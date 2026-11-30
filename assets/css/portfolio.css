@@ -51,9 +51,11 @@
 
 .portfolio-hero__desc {
   margin: 0;
-  font-size: 15px;
+  font-size: 13.8px;
   color: var(--ink-secondary);
-  line-height: 1.72;
+  line-height: 1.66;
+  text-align: justify;
+  text-justify: inter-ideograph;
 }
 
 .portfolio-hero__metrics {
@@ -297,9 +299,11 @@
 
 .gallery-card__desc {
   margin: 4px 0 0;
-  font-size: 13.5px;
+  font-size: 12.8px;
   color: var(--ink-secondary);
-  line-height: 1.6;
+  line-height: 1.56;
+  text-align: justify;
+  text-justify: inter-ideograph;
 }
 
 .gallery-card__footer {
@@ -528,9 +532,11 @@
 }
 
 .lightbox__meta-val {
-  font-size: 14px;
+  font-size: 13px;
   color: #e8ecf4;
   line-height: 1.55;
+  text-align: justify;
+  text-justify: inter-ideograph;
 }
 
 .lightbox__meta-val--klein {
