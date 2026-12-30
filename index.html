@@ -11,9 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/gallery-tokens.css?v=20261230b" />
-  <link rel="stylesheet" href="assets/css/paper-wall.css?v=20261230b" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261230b" />
+  <link rel="stylesheet" href="assets/css/gallery-tokens.css?v=20261230c" />
+  <link rel="stylesheet" href="assets/css/paper-wall.css?v=20261230c" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261230c" />
 </head>
 <body data-page="home">
   <!-- Layer 1: Unified Overhead 75-deg Track Spotlight Lighting Field -->
@@ -175,6 +175,69 @@
                 <span class="specimen-label"><span class="specimen-label__idx">03</span><span data-i18n="interests.cities">Cities</span></span>
                 <span class="specimen-label"><span class="specimen-label__idx">04</span><span data-i18n="interests.thermal">Thermal Environment</span></span>
                 <span class="specimen-label"><span class="specimen-label__idx">05</span><span data-i18n="interests.climate">Climate Change</span></span>
+              </div>
+
+              <!-- Architectural Research Impact & Signature Contributions Ledger -->
+              <div class="impact-ledger tactile-cardstock" aria-label="Research Impact Highlights">
+                <img class="hw-pin impact-ledger__pin-tl" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" draggable="false" />
+                <img class="hw-pin impact-ledger__pin-tr" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" draggable="false" />
+
+                <div class="impact-ledger__topbar">
+                  <span class="impact-ledger__title" data-i18n="impact.heading">RESEARCH IMPACT LEDGER · 2020 — 2026</span>
+                  <span class="impact-ledger__badge" data-i18n="impact.tagline">BUILDING SCIENCE × COMPUTATIONAL DESIGN</span>
+                </div>
+
+                <div class="impact-metrics-grid">
+                  <a class="impact-metric" href="#publications">
+                    <div class="impact-metric__num-row">
+                      <span class="impact-metric__val">03</span>
+                      <span class="impact-metric__tag" data-i18n="impact.m1.tag">2× 1ST AUTHOR</span>
+                    </div>
+                    <span class="impact-metric__label" data-i18n="impact.m1.label">Journal Articles (2026)</span>
+                    <span class="impact-metric__sub" data-i18n="impact.m1.sub">Results Eng. · JAABE · SETA</span>
+                  </a>
+
+                  <a class="impact-metric" href="#publications">
+                    <div class="impact-metric__num-row">
+                      <span class="impact-metric__val">12,080</span>
+                      <span class="impact-metric__tag" data-i18n="impact.m2.tag">41 COUNTRIES</span>
+                    </div>
+                    <span class="impact-metric__label" data-i18n="impact.m2.label">Global BIPV Dataset</span>
+                    <span class="impact-metric__sub" data-i18n="impact.m2.sub">62 Cities · 7.10% Cross-City MAPE</span>
+                  </a>
+
+                  <a class="impact-metric" href="#awards">
+                    <div class="impact-metric__num-row">
+                      <span class="impact-metric__val">20</span>
+                      <span class="impact-metric__tag" data-i18n="impact.m3.tag">2× NAT. 1ST</span>
+                    </div>
+                    <span class="impact-metric__label" data-i18n="impact.m3.label">Design &amp; Academic Honors</span>
+                    <span class="impact-metric__sub" data-i18n="impact.m3.sub">6 National &amp; Provincial 1st Prizes</span>
+                  </a>
+
+                  <a class="impact-metric" href="portfolio.html">
+                    <div class="impact-metric__num-row">
+                      <span class="impact-metric__val">09</span>
+                      <span class="impact-metric__tag" data-i18n="impact.m4.tag">40 PLATES</span>
+                    </div>
+                    <span class="impact-metric__label" data-i18n="impact.m4.label">Architectural Works</span>
+                    <span class="impact-metric__sub" data-i18n="impact.m4.sub">Green · Civic · Urban · Space</span>
+                  </a>
+                </div>
+
+                <div class="impact-signatures">
+                  <button type="button" class="impact-sig-item" data-quick-open-paper="paper-2026-01">
+                    <span class="impact-sig__kicker" data-i18n="impact.sig1.kicker">SIGNATURE WORK I · JCR Q1 · IF 6.0</span>
+                    <span class="impact-sig__title" data-i18n="impact.sig1.title">Occlusion-Aware BIPV Facade Yield ML</span>
+                    <span class="impact-sig__stat" data-i18n="impact.sig1.stat">7.10% cross-city MAPE · 5× faster than physical simulation · Open Reader ↗</span>
+                  </button>
+
+                  <button type="button" class="impact-sig-item" data-quick-open-paper="paper-2026-02">
+                    <span class="impact-sig__kicker" data-i18n="impact.sig2.kicker">SIGNATURE WORK II · A&amp;HCI / SCIE</span>
+                    <span class="impact-sig__title" data-i18n="impact.sig2.title">Generative Historic Facade Color Planning</span>
+                    <span class="impact-sig__stat" data-i18n="impact.sig2.stat">250+ schemes · Silhouette 0.58 → 0.73 · Expert r &gt; 0.8 · Open Reader ↗</span>
+                  </button>
+                </div>
               </div>
             </div>
           </div>
@@ -505,8 +568,8 @@
 
   <script src="assets/vendor/pdfjs/pdf.min.js"></script>
   <script src="assets/vendor/qrcode.min.js"></script>
-  <script src="assets/js/i18n-data.js?v=20261230b"></script>
-  <script src="assets/js/paper-wall-engine.js?v=20261230b"></script>
-  <script src="assets/js/main.js?v=20261230b"></script>
+  <script src="assets/js/i18n-data.js?v=20261230c"></script>
+  <script src="assets/js/paper-wall-engine.js?v=20261230c"></script>
+  <script src="assets/js/main.js?v=20261230c"></script>
 </body>
 </html>

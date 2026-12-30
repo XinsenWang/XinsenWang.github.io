@@ -309,6 +309,14 @@
           if (paper) readerCtrl.open(paper, openBtn, data.owner);
         });
       }
+
+      // Hero Signature Works quick-launch directly into the Archival PDF Reader
+      document.querySelectorAll("[data-quick-open-paper]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const paper = data.papers.find((p) => p.id === btn.dataset.quickOpenPaper);
+          if (paper) readerCtrl.open(paper, null, data.owner);
+        });
+      });
     }
 
     // Figure Zoom Modal close
