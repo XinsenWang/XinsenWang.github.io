@@ -16,28 +16,33 @@
   <!-- Layer 1: Overhead 75-deg Track Spotlight Field -->
   <div class="lighting-overlay" aria-hidden="true"></div>
 
-  <!-- Top Frosted Museum Glass Bar -->
-  <header class="masthead">
+  <!-- Top Floating Frosted Museum Glass Capsule -->
+  <header class="masthead" style="position:fixed;left:0;right:0;top:0;">
     <div class="masthead__inner">
-      <div class="nav-left">
-        <a class="nav-pill-link" href="index.html" data-i18n="nav.backHome">← Homepage</a>
-        <a class="nav-brand" href="wall.html">
-          <span class="nav-brand__badge" aria-hidden="true">W</span>
-          <span data-i18n="nav.brand">XINSEN WANG</span>
-          <span class="nav-brand__sub">// PAPER WALL</span>
-        </a>
-      </div>
+      <div class="masthead__capsule">
+        <div class="nav-left">
+          <a class="nav-cta-pill nav-cta-pill--ghost" href="index.html" data-i18n="nav.backHome">← Homepage</a>
+          <a class="nav-brand" href="wall.html">
+            <span class="nav-brand__badge" aria-hidden="true">W</span>
+            <span data-i18n="nav.brand">XINSEN WANG</span>
+            <span class="nav-brand__sub">// PAPER WALL</span>
+          </a>
+        </div>
 
-      <div class="nav-right">
-        <a class="nav-pill-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
-        <button type="button" class="lighting-toggle" title="Toggle Gallery Lighting (4300K / 5400K)">
-          <i class="lighting-toggle__dot" aria-hidden="true"></i>
-          <span>4300K Warm</span>
-        </button>
-        <button type="button" class="lang-toggle" aria-label="Switch Language">
-          <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
-          <span class="lang-toggle__opt" data-lang="zh">中文</span>
-        </button>
+        <div class="nav-right">
+          <button type="button" class="lighting-toggle" title="Toggle Gallery Lighting (4300K / 5400K)">
+            <i class="lighting-toggle__dot" aria-hidden="true"></i>
+            <span>4300K Warm</span>
+          </button>
+          <button type="button" class="lang-toggle" aria-label="Switch Language">
+            <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
+            <span class="lang-toggle__opt" data-lang="zh">中文</span>
+          </button>
+          <a class="nav-cta-pill" href="portfolio.html">
+            <span data-i18n="nav.portfolio">Portfolio</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
       </div>
     </div>
   </header>

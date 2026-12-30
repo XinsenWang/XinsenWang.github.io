@@ -1,16 +1,15 @@
 /* ==========================================================================
-   Xinsen Wang — Tactile Physical Gallery Academic Homepage Styles
-   Every section is mounted onto the continuous Shimizu Concrete + Plaster Wall
+   Xinsen Wang — Pure Tactile Architectural Exhibition Homepage Styles
+   Zero flat digital SaaS UI: every module is a physical museum artifact
    ========================================================================== */
 
-/* Shared Wall Content Track (sits to the right of the Shimizu concrete column) */
 .wall-section-inner {
   margin-left: var(--concrete-width);
   max-width: calc(var(--content-max) + var(--wall-pad-x) * 2);
   padding: 0 var(--wall-pad-x);
 }
 
-/* Section Wall Inscription Header */
+/* Museum Wall Curatorial Inscription Heading (NO vertical digital bars!) */
 .wall-section-head {
   display: flex;
   flex-wrap: wrap;
@@ -19,7 +18,7 @@
   gap: 12px 20px;
   padding-bottom: 12px;
   margin-bottom: 22px;
-  border-bottom: 1px solid var(--line-subtle);
+  border-bottom: 1px solid rgba(35, 31, 26, 0.13);
 }
 
 .wall-section-title-group {
@@ -27,11 +26,11 @@
 }
 
 .wall-section-kicker {
-  margin: 0 0 4px;
+  margin: 0 0 5px;
   font-family: var(--font-mono);
   font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
+  font-weight: 500;
+  letter-spacing: 0.20em;
   text-transform: uppercase;
   color: var(--ink-muted);
 }
@@ -39,41 +38,29 @@
 .wall-section-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(21px, 2.3vw, 27px);
-  font-weight: 700;
-  letter-spacing: -0.025em;
+  font-size: clamp(22px, 2.4vw, 29px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
   line-height: 1.15;
-  color: var(--ink-primary);
-  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.52);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.wall-section-title::before {
-  content: "";
-  width: 4px;
-  height: 0.85em;
-  border-radius: 2px;
-  background: var(--accent-klein);
-  display: inline-block;
+  color: rgba(28, 26, 24, 0.90);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.62);
 }
 
 /* ==========================================================================
-   Zone 00: Curatorial Profile Installation (Left Pinned Portrait + Right Cards)
+   Zone 00: Curatorial Profile Wall Installation
    ========================================================================== */
 .profile-band {
-  padding: clamp(28px, 3.8vw, 44px) 0 36px;
+  padding: clamp(26px, 3.6vw, 42px) 0 38px;
 }
 
 .profile-grid {
   display: grid;
-  grid-template-columns: 238px minmax(0, 1fr);
-  gap: 28px 46px;
+  grid-template-columns: 244px minmax(0, 1fr);
+  gap: 28px 48px;
   align-items: start;
 }
 
-/* Left Pinned Archival Portrait Print + Identity Plaque */
+/* Left Side: Physical Mounted Archival Portrait + Engraved Museum Nameplate */
 .curator-column {
   display: flex;
   flex-direction: column;
@@ -84,23 +71,50 @@
   position: relative;
   padding: 12px 12px 30px;
   background-color: #fcfbf8;
-  background-image: url("../textures/cardstock-rag.webp");
-  background-size: 360px 360px;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(238, 234, 225, 0.26)),
+    url("../textures/cardstock-rag.webp");
+  background-size: 100% 100%, 360px 360px;
   border: 1px solid rgba(35, 31, 26, 0.14);
-  border-radius: 2px;
-  transform: rotate(-0.75deg);
+  border-radius: 1.5px;
+  transform: rotate(-0.7deg);
   box-shadow:
     0 2px 4px rgba(22, 19, 14, 0.12),
     0 14px 26px -8px rgba(22, 19, 14, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
   transition: transform 0.45s var(--ease-pendulum), box-shadow 0.45s var(--ease-pendulum);
+}
+
+.portrait-mount::before,
+.portrait-mount::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  width: 44%;
+  height: 14px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.portrait-mount::before {
+  left: 6px;
+  background: rgba(20, 17, 13, 0.20);
+  filter: blur(7px);
+  transform: skewX(-10deg) rotate(-2.2deg);
+}
+
+.portrait-mount::after {
+  right: 6px;
+  background: rgba(20, 17, 13, 0.22);
+  filter: blur(8px);
+  transform: skewX(10deg) rotate(2.4deg);
 }
 
 .portrait-mount:hover {
   transform: rotate(0deg) translateY(-2px);
   box-shadow:
     0 3px 6px rgba(22, 19, 14, 0.13),
-    0 20px 34px -8px rgba(22, 19, 14, 0.26);
+    0 22px 36px -8px rgba(22, 19, 14, 0.26);
 }
 
 .portrait-pin-top {
@@ -114,7 +128,7 @@
   right: -18px;
   width: 68px;
   transform: rotate(22deg);
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 .portrait-photo-well {
@@ -122,7 +136,7 @@
   width: 100%;
   aspect-ratio: 1;
   overflow: hidden;
-  border: 1px solid rgba(28, 25, 20, 0.10);
+  border: 1px solid rgba(28, 25, 20, 0.11);
   background: #e5e2dc;
 }
 
@@ -139,7 +153,7 @@
   background-image: url("../textures/paper-grain.webp");
   background-size: 260px 260px;
   mix-blend-mode: multiply;
-  opacity: 0.18;
+  opacity: 0.20;
   pointer-events: none;
 }
 
@@ -149,7 +163,7 @@
   right: 12px;
   bottom: 8px;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 8.8px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-muted);
@@ -157,105 +171,130 @@
   justify-content: space-between;
 }
 
-.curator-identity {
+/* Engraved Museum Wall Nameplate Card beneath Portrait (Replaces floating blue web text!) */
+.curator-nameplate {
+  position: relative;
   margin-top: 16px;
+  padding: 14px 15px 13px;
+}
+
+.curator-nameplate::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(35, 31, 26, 0.08);
+  pointer-events: none;
+}
+
+.curator-name-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(35, 31, 26, 0.10);
 }
 
 .curator-name {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: 19px;
   font-weight: 700;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
   color: var(--ink-primary);
-  line-height: 1.2;
+  line-height: 1.15;
 }
 
 .curator-name-sub {
-  display: block;
-  margin-top: 3px;
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--accent-klein);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--accent-bronze);
+  white-space: nowrap;
 }
 
 .curator-affil {
-  margin: 7px 0 0;
-  font-size: 12.8px;
+  margin: 8px 0 0;
+  font-size: 12.2px;
   color: var(--ink-secondary);
-  line-height: 1.48;
+  line-height: 1.5;
 }
 
 .curator-links {
   list-style: none;
-  margin: 14px 0 0;
-  padding: 12px 0 0;
-  border-top: 1px solid var(--line-subtle);
+  margin: 12px 0 0;
+  padding: 10px 0 0;
+  border-top: 1px dashed rgba(35, 31, 26, 0.13);
   display: grid;
-  gap: 8px;
+  gap: 7px;
 }
 
 .curator-links li {
   display: flex;
   align-items: center;
-  gap: 9px;
-  font-size: 13px;
+  gap: 8px;
+  font-size: 12.4px;
   color: var(--ink-secondary);
 }
 
-.curator-links svg {
-  width: 15px;
-  height: 15px;
-  color: var(--ink-primary);
+.curator-links__tag {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  min-width: 34px;
   flex-shrink: 0;
 }
 
 .curator-links a {
-  color: var(--ink-secondary);
+  color: var(--ink-primary);
   font-weight: 500;
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
   overflow-wrap: anywhere;
+  border-bottom: 1px solid transparent;
 }
 
 .curator-links a:hover {
-  color: var(--accent-klein);
-}
-
-.curator-links a:hover svg {
-  color: var(--accent-klein);
+  color: var(--accent-primary);
+  border-bottom-color: var(--accent-primary-border);
 }
 
 .curator-links__accent a {
-  color: var(--accent-klein);
+  color: var(--accent-primary);
   font-weight: 600;
 }
 
-.curator-links__accent svg {
-  color: var(--accent-klein);
-}
-
-/* Right Curatorial Column: Concise Justified Intro + 3 Pinned Index Cards */
+/* Right Curatorial Column: Wall Statement + Physical Archival Specimen Slips */
 .curator-main {
   min-width: 0;
   padding-top: 4px;
 }
 
 .about-kicker {
-  margin: 0 0 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
   font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--accent-bronze);
 }
 
+.about-kicker::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--accent-bronze);
+}
+
 .about-lead {
-  margin: 0 0 18px;
-  font-size: 15.4px;
-  line-height: 1.72;
+  margin: 0 0 22px;
+  font-size: 15.2px;
+  line-height: 1.74;
   color: var(--ink-secondary);
   text-align: justify;
   text-justify: inter-ideograph;
@@ -266,115 +305,206 @@
   font-weight: 600;
 }
 
-/* 3 Pinned Archival Cotton-Rag Index Cards */
+/* 3 Physical Archival Index Slips (Museum Catalog Cards — Zero SaaS Colored Top Bars!) */
 .index-cards-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  margin-bottom: 18px;
+  gap: 16px;
+  margin-bottom: 22px;
 }
 
-.pinned-index-card {
-  padding: 15px 14px 13px;
+.archival-slip {
+  position: relative;
+  padding: 18px 15px 14px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  border-top: 2.5px solid var(--accent-klein);
-  transition: transform 0.35s var(--ease-pendulum), box-shadow 0.35s var(--ease-pendulum);
+  gap: 5px;
+  overflow: visible;
+  transition: transform 0.42s var(--ease-pendulum), box-shadow 0.42s var(--ease-pendulum);
 }
 
-.pinned-index-card:nth-child(1) { transform: rotate(-0.35deg); }
-.pinned-index-card:nth-child(2) { transform: rotate(0.28deg); border-top-color: var(--accent-bronze); }
-.pinned-index-card:nth-child(3) { transform: rotate(-0.22deg); }
+/* Subtle paper fiber multiply grain + inner museum blind-debossed border */
+.archival-slip::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../textures/paper-grain.webp");
+  background-size: 280px 280px;
+  mix-blend-mode: multiply;
+  opacity: 0.28;
+  pointer-events: none;
+}
 
-.pinned-index-card:hover {
-  transform: rotate(0deg) translateY(-2px);
+.archival-slip::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 8%;
+  right: 8%;
+  height: 12px;
+  z-index: -1;
+  background: rgba(20, 17, 13, 0.22);
+  filter: blur(8px);
+  transform: translateY(3px);
+  pointer-events: none;
+  transition: transform 0.42s var(--ease-pendulum), opacity 0.42s ease;
+}
+
+.archival-slip:nth-child(1) { transform: rotate(-0.45deg); }
+.archival-slip:nth-child(2) { transform: rotate(0.32deg); }
+.archival-slip:nth-child(3) { transform: rotate(-0.28deg); }
+
+.archival-slip:hover {
+  transform: rotate(0deg) translateY(-3px);
   box-shadow:
-    0 3px 5px rgba(22, 19, 14, 0.10),
-    0 16px 26px -8px rgba(22, 19, 14, 0.20);
+    0 3px 5px rgba(22, 19, 14, 0.11),
+    0 18px 28px -8px rgba(22, 19, 14, 0.22);
 }
 
-.pinned-index-card .hw-pin {
+.archival-slip:hover::after {
+  transform: translateY(7px);
+  opacity: 0.85;
+}
+
+/* Top hardware: translucent drafting tape or single centered machined pin */
+.archival-slip__tape {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  width: 56px;
+  height: auto;
+  transform: translateX(-50%) rotate(-2deg);
+  pointer-events: none;
+  user-select: none;
+  z-index: 6;
+  filter: drop-shadow(0 1px 2px rgba(20, 17, 13, 0.16));
+}
+
+.archival-slip:nth-child(2) .archival-slip__tape {
+  transform: translateX(-50%) rotate(2.4deg);
+}
+
+.archival-slip__pin {
   top: -7px;
-  right: 12px;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
-.index-card__label {
+.archival-slip__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-bottom: 6px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid rgba(35, 31, 26, 0.10);
+}
+
+.archival-slip__code {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 9.8px;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.10em;
   text-transform: uppercase;
-  color: var(--accent-klein);
-}
-
-.pinned-index-card:nth-child(2) .index-card__label {
   color: var(--accent-bronze);
 }
 
-.index-card__title {
+.archival-slip__num {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--ink-muted);
+}
+
+.archival-slip__title {
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 13.8px;
   font-weight: 700;
   color: var(--ink-primary);
   line-height: 1.32;
 }
 
-.index-card__sub {
-  font-size: 12.4px;
+.archival-slip__sub {
+  font-size: 12.2px;
   color: var(--ink-muted);
   line-height: 1.48;
 }
 
-/* Tactile Research Field Specimen Tags */
-.specimen-tags {
+/* Tactile Architectural Specimen Labels (Zero SaaS Icons! Pure Letterpress/Stamped Linen Strips) */
+.specimen-strip {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 8px 10px;
+  padding-top: 2px;
 }
 
-.specimen-tag {
+.specimen-label {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: 3px;
-  background: rgba(252, 251, 248, 0.78);
-  border: 1px solid var(--cardstock-border);
+  gap: 7px;
+  padding: 5px 11px 5px 9px;
+  background-color: rgba(252, 250, 246, 0.80);
+  background-image: url("../textures/cardstock-rag.webp");
+  background-size: 260px 260px;
+  border: 1px solid rgba(35, 31, 26, 0.14);
+  border-radius: 1.5px;
   color: var(--ink-primary);
-  font-family: var(--font-display);
-  font-size: 12.6px;
+  font-family: var(--font-mono);
+  font-size: 11.2px;
   font-weight: 500;
+  letter-spacing: 0.04em;
   box-shadow:
-    0 1px 2px rgba(22, 19, 14, 0.06),
-    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    0 1px 2px rgba(22, 19, 14, 0.08),
+    0 4px 8px -3px rgba(22, 19, 14, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 0.86);
+  transition: transform 0.25s var(--ease-pendulum), border-color 0.2s ease;
 }
 
-.specimen-tag svg {
-  width: 14px;
-  height: 14px;
-  color: var(--accent-klein);
-  flex-shrink: 0;
+.specimen-label:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent-primary-border);
+}
+
+.specimen-label__idx {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: var(--accent-bronze);
+  padding-right: 6px;
+  border-right: 1px solid rgba(35, 31, 26, 0.14);
 }
 
 /* ==========================================================================
    Zone 01: Pinned News Dispatch Sheet
    ========================================================================== */
 .news-band {
-  padding: 18px 0 38px;
+  padding: 18px 0 40px;
 }
 
 .dispatch-sheet {
-  padding: 20px 24px;
+  padding: 22px 26px;
+}
+
+.dispatch-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../textures/paper-grain.webp");
+  background-size: 320px 320px;
+  mix-blend-mode: multiply;
+  opacity: 0.24;
+  pointer-events: none;
 }
 
 .dispatch-sheet .hw-pin--tl { top: 10px; left: 10px; }
 .dispatch-sheet .hw-pin--tr { top: 10px; right: 10px; }
 
 .news-list {
+  position: relative;
+  z-index: 2;
   list-style: none;
   margin: 0;
-  padding: 0 8px;
+  padding: 0 10px;
   display: grid;
   gap: 10px;
 }
@@ -384,10 +514,10 @@
   grid-template-columns: 74px minmax(0, 1fr);
   gap: 14px;
   align-items: baseline;
-  font-size: 14.5px;
-  line-height: 1.6;
+  font-size: 14.4px;
+  line-height: 1.62;
   padding-bottom: 9px;
-  border-bottom: 1px dashed rgba(35, 31, 26, 0.10);
+  border-bottom: 1px dashed rgba(35, 31, 26, 0.11);
 }
 
 .news-list li:last-child {
@@ -397,9 +527,9 @@
 
 .news-date {
   font-family: var(--font-mono);
-  font-size: 12.2px;
+  font-size: 12px;
   font-weight: 600;
-  color: var(--accent-klein);
+  color: var(--accent-bronze);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -419,7 +549,7 @@
    Zone 02: CENTERPIECE — Physical Hanging Paper Exhibition Wall
    ========================================================================== */
 .papers-band {
-  padding: 20px 0 46px;
+  padding: 20px 0 48px;
 }
 
 .wall-controls-bar {
@@ -433,9 +563,10 @@
   display: inline-flex;
   padding: 3px;
   border-radius: 999px;
-  background: rgba(252, 251, 248, 0.68);
-  border: 1px solid var(--cardstock-border);
-  box-shadow: inset 0 1px 2px rgba(22, 18, 14, 0.06);
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 2px rgba(22, 18, 14, 0.05);
 }
 
 .segmented-btn {
@@ -444,13 +575,13 @@
   border-radius: 999px;
   background: transparent;
   color: var(--ink-secondary);
-  font-size: 12.5px;
+  font-size: 12.2px;
   font-weight: 600;
   transition: all 0.18s ease;
 }
 
 .segmented-btn.is-active {
-  background: #1e1c19;
+  background: var(--accent-charcoal);
   color: #faf8f3;
   box-shadow: 0 2px 6px rgba(18, 15, 11, 0.22);
 }
@@ -459,23 +590,23 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 13px;
+  padding: 6px 14px;
   border-radius: 999px;
-  border: 1px solid var(--accent-klein-border);
-  background: var(--accent-klein-soft);
-  color: var(--accent-klein);
+  border: 1px solid rgba(35, 31, 26, 0.16);
+  background: rgba(252, 250, 246, 0.78);
+  color: var(--ink-primary);
   font-family: var(--font-mono);
-  font-size: 11.8px;
+  font-size: 11.5px;
   font-weight: 600;
+  box-shadow: 0 2px 6px rgba(22, 18, 14, 0.07);
 }
 
 .wall-action-pill:hover {
-  background: var(--accent-klein);
-  border-color: var(--accent-klein);
-  color: #ffffff;
+  background: var(--accent-charcoal);
+  border-color: var(--accent-charcoal);
+  color: #faf8f3;
 }
 
-/* Embedded Hanging Rail Area */
 .embedded-wall-stage {
   position: relative;
   width: 100%;
@@ -486,7 +617,7 @@
   display: none;
 }
 
-/* Alternative View: Visual Abstracts Tactile Cards (for quick graphical inspection) */
+/* Alternative View: Visual Abstracts Tactile Cards */
 .visual-pub-list {
   display: grid;
   gap: 20px;
@@ -512,7 +643,7 @@
 .visual-pub-media {
   position: relative;
   border: 1px solid rgba(28, 25, 20, 0.12);
-  border-radius: 3px;
+  border-radius: 2px;
   overflow: hidden;
   background: #ffffff;
   cursor: zoom-in;
@@ -531,16 +662,16 @@
   top: 8px;
   left: 8px;
   padding: 3px 9px;
-  border-radius: 3px;
-  background: var(--accent-klein);
-  color: #ffffff;
+  border-radius: 2px;
+  background: var(--washi-terracotta-bg);
+  color: #fdf9f5;
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 10.2px;
   font-weight: 600;
 }
 
 .visual-pub-ribbon--co {
-  background: #2b2926;
+  background: var(--washi-charcoal-bg);
 }
 
 .visual-pub-schematic {
@@ -563,15 +694,13 @@
 
 .visual-pub-authors {
   margin: 0 0 4px;
-  font-size: 13.5px;
+  font-size: 13.4px;
   color: var(--ink-muted);
 }
 
 .visual-pub-authors strong {
   color: var(--ink-primary);
-  text-decoration: underline;
-  text-decoration-color: var(--accent-klein-border);
-  text-underline-offset: 3px;
+  border-bottom: 1.5px solid var(--accent-bronze);
 }
 
 .visual-pub-journal {
@@ -583,7 +712,7 @@
 .visual-pub-journal em {
   font-style: normal;
   font-weight: 600;
-  color: var(--accent-klein);
+  color: var(--accent-bronze);
 }
 
 .visual-pub-summary {
@@ -606,39 +735,39 @@
   align-items: center;
   gap: 5px;
   padding: 5px 11px;
-  border-radius: 4px;
-  border: 1px solid var(--cardstock-border);
+  border-radius: 3px;
+  border: 1px solid rgba(35, 31, 26, 0.16);
   background: #ffffff;
   color: var(--ink-primary);
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 11.2px;
   font-weight: 600;
   transition: all 0.16s ease;
 }
 
 .tactile-btn:hover {
-  border-color: var(--accent-klein);
-  color: var(--accent-klein);
-  background: var(--accent-klein-soft);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  background: var(--accent-primary-soft);
 }
 
 .tactile-btn--primary {
-  background: var(--accent-klein);
-  border-color: var(--accent-klein);
-  color: #ffffff;
+  background: var(--accent-charcoal);
+  border-color: var(--accent-charcoal);
+  color: #faf8f3;
 }
 
 .tactile-btn--primary:hover {
-  background: var(--accent-klein-hover);
-  border-color: var(--accent-klein-hover);
+  background: #36322d;
+  border-color: #36322d;
   color: #ffffff;
 }
 
 /* ==========================================================================
-   Zone 03: Educations & Research Groups — Architectural Datum Plaques
+   Zone 03: Educations & Research Groups — Architectural Wall Plaques
    ========================================================================== */
 .edu-band {
-  padding: 18px 0 38px;
+  padding: 18px 0 40px;
 }
 
 .edu-list {
@@ -654,12 +783,18 @@
   grid-template-columns: 142px minmax(0, 1fr);
   gap: 18px;
   align-items: start;
-  padding: 15px 18px;
-  border-left: 3.5px solid var(--line-strong);
+  padding: 16px 20px;
 }
 
-.edu-item--current {
-  border-left-color: var(--accent-klein);
+.edu-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../textures/paper-grain.webp");
+  background-size: 320px 320px;
+  mix-blend-mode: multiply;
+  opacity: 0.22;
+  pointer-events: none;
 }
 
 .edu-item .hw-pin {
@@ -669,9 +804,9 @@
 
 .edu-date {
   font-family: var(--font-mono);
-  font-size: 12.2px;
+  font-size: 12px;
   font-weight: 600;
-  color: var(--accent-klein);
+  color: var(--accent-bronze);
   font-variant-numeric: tabular-nums;
   padding-top: 2px;
 }
@@ -685,14 +820,14 @@
 
 .edu-role {
   margin: 3px 0 0;
-  font-size: 13.8px;
+  font-size: 13.6px;
   color: var(--ink-secondary);
   font-weight: 500;
 }
 
 .edu-desc {
   margin: 6px 0 0;
-  font-size: 13.6px;
+  font-size: 13.5px;
   color: var(--ink-muted);
   line-height: 1.58;
   text-align: justify;
@@ -700,20 +835,33 @@
 }
 
 /* ==========================================================================
-   Zone 04: Honors & Awards — Archival Ledger Sheet
+   Zone 04: Honors & Awards — Archival Museum Ledger Sheet
    ========================================================================== */
 .awards-band {
-  padding: 18px 0 38px;
+  padding: 18px 0 40px;
 }
 
 .awards-ledger {
-  padding: 20px 22px;
+  padding: 22px 24px;
+}
+
+.awards-ledger::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../textures/paper-grain.webp");
+  background-size: 320px 320px;
+  mix-blend-mode: multiply;
+  opacity: 0.22;
+  pointer-events: none;
 }
 
 .awards-ledger .hw-pin--tl { top: 10px; left: 10px; }
 .awards-ledger .hw-pin--tr { top: 10px; right: 10px; }
 
 .awards-summary {
+  position: relative;
+  z-index: 2;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -726,25 +874,27 @@
   align-items: center;
   gap: 6px;
   padding: 4px 12px;
-  border-radius: 3px;
-  background: rgba(240, 236, 228, 0.72);
-  border: 1px solid var(--cardstock-border);
+  border-radius: 2px;
+  background: rgba(238, 234, 226, 0.72);
+  border: 1px solid rgba(35, 31, 26, 0.12);
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 11.2px;
   color: var(--ink-secondary);
 }
 
 .award-stat-pill strong {
-  color: var(--accent-klein);
+  color: var(--accent-bronze);
   font-weight: 700;
 }
 
 .award-list {
+  position: relative;
+  z-index: 2;
   list-style: none;
   margin: 0;
   padding: 0 6px;
   display: grid;
-  gap: 6px;
+  gap: 5px;
 }
 
 .award-row {
@@ -753,19 +903,19 @@
   align-items: center;
   gap: 12px;
   padding: 8px 10px;
-  border-left: 2.5px solid var(--line-strong);
+  border-left: 2px solid rgba(35, 31, 26, 0.18);
   border-bottom: 1px dashed rgba(35, 31, 26, 0.09);
-  font-size: 13.8px;
+  font-size: 13.6px;
 }
 
 .award-row--top {
-  border-left-color: var(--accent-klein);
-  background: rgba(20, 59, 140, 0.028);
+  border-left-color: var(--accent-bronze);
+  background: rgba(142, 90, 59, 0.035);
 }
 
 .award-level {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 10.2px;
   font-weight: 600;
   padding: 2px 7px;
   border-radius: 2px;
@@ -775,8 +925,8 @@
 }
 
 .award-row--top .award-level {
-  background: var(--accent-klein-soft);
-  color: var(--accent-klein);
+  background: var(--accent-bronze-soft);
+  color: var(--accent-bronze);
 }
 
 .award-title {
@@ -786,42 +936,44 @@
 
 .award-prize {
   font-family: var(--font-mono);
-  font-size: 11.8px;
+  font-size: 11.5px;
   font-weight: 600;
   color: var(--ink-secondary);
   white-space: nowrap;
 }
 
 .award-row--top .award-prize {
-  color: var(--accent-klein);
+  color: var(--accent-terracotta);
 }
 
 .awards-toggle-btn {
+  position: relative;
+  z-index: 2;
   margin: 14px 0 0 8px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
   padding: 6px 14px;
-  border: 1px solid var(--cardstock-border);
+  border: 1px solid rgba(35, 31, 26, 0.16);
   border-radius: 999px;
   background: #ffffff;
   color: var(--ink-primary);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 11.8px;
   font-weight: 600;
 }
 
 .awards-toggle-btn:hover {
-  border-color: var(--accent-klein);
-  color: var(--accent-klein);
-  background: var(--accent-klein-soft);
+  border-color: var(--accent-charcoal);
+  background: var(--accent-charcoal);
+  color: #faf8f3;
 }
 
 /* ==========================================================================
-   Zone 05: Architectural Portfolio Pin-Up Strip
+   Zone 05: Architectural Portfolio Studio Pin-Up Strip
    ========================================================================== */
 .portfolio-band {
-  padding: 18px 0 56px;
+  padding: 18px 0 58px;
 }
 
 .portfolio-strip-box {
@@ -834,13 +986,13 @@
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .portfolio-strip-desc {
   margin: 0;
   max-width: 62ch;
-  font-size: 14.4px;
+  font-size: 14.3px;
   color: var(--ink-secondary);
   line-height: 1.62;
   text-align: justify;
@@ -859,7 +1011,7 @@
   padding: 8px 8px 10px;
   background: #fcfbf8;
   border: 1px solid var(--cardstock-border);
-  border-radius: 2px;
+  border-radius: 1.5px;
   box-shadow:
     0 2px 4px rgba(22, 19, 14, 0.11),
     0 10px 20px -6px rgba(22, 19, 14, 0.18);
@@ -921,8 +1073,8 @@
 
 .pinup-mini__code {
   font-family: var(--font-mono);
-  font-size: 10.5px;
-  color: var(--accent-klein);
+  font-size: 10.2px;
+  color: var(--accent-bronze);
   font-weight: 600;
   flex-shrink: 0;
 }
@@ -933,9 +1085,9 @@
   gap: 7px;
   padding: 9px 17px;
   border-radius: 999px;
-  background: #1e1c19;
+  background: var(--accent-charcoal);
   color: #faf8f3;
-  font-size: 13px;
+  font-size: 12.8px;
   font-weight: 600;
   white-space: nowrap;
   box-shadow: 0 6px 16px -4px rgba(18, 15, 11, 0.34);
@@ -943,14 +1095,12 @@
 }
 
 .museum-cta-btn:hover {
-  background: var(--accent-klein);
+  background: #36322d;
   color: #ffffff;
   transform: translateY(-1px);
 }
 
-/* ==========================================================================
-   Responsive Adjustments
-   ========================================================================== */
+/* Responsive */
 @media (max-width: 960px) {
   .profile-grid {
     grid-template-columns: 1fr;
@@ -960,19 +1110,19 @@
   .curator-column {
     flex-direction: row;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: flex-start;
     gap: 18px 24px;
   }
 
   .portrait-mount {
-    width: 158px;
+    width: 164px;
     flex-shrink: 0;
   }
 
-  .curator-identity {
+  .curator-nameplate {
     margin-top: 0;
     flex: 1;
-    min-width: 210px;
+    min-width: 220px;
   }
 
   .index-cards-grid {

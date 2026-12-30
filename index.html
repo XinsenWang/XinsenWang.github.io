@@ -24,46 +24,47 @@
     <!-- Layer 0b: Left Structural Fair-Faced Shimizu Concrete Column -->
     <aside class="concrete-column" aria-hidden="true"></aside>
 
-    <!-- Layer 6: Frosted Museum Glass Navigation Masthead -->
+    <!-- Layer 6: Floating Frosted Museum Glass Navigation Capsule -->
     <header class="masthead">
       <div class="masthead__inner">
-        <div class="nav-left">
-          <a class="nav-brand" href="index.html">
-            <span class="nav-brand__badge" aria-hidden="true">W</span>
-            <span data-i18n="nav.brand">XINSEN WANG</span>
-            <span class="nav-brand__sub" data-i18n="nav.brandSub">// ARCHIVE</span>
-          </a>
-          <nav aria-label="Primary Navigation">
-            <ul class="nav-links">
-              <li><a href="#about" data-i18n="nav.about">Profile</a></li>
-              <li><a href="#news" data-i18n="nav.news">Dispatch</a></li>
-              <li><a href="#publications" data-i18n="nav.publications">Paper Wall</a></li>
-              <li><a href="#educations" data-i18n="nav.educations">Timeline</a></li>
-              <li><a href="#awards" data-i18n="nav.awards">Honors</a></li>
-              <li>
-                <a class="nav-pill-link" href="portfolio.html">
-                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-                  <span data-i18n="nav.portfolio">Portfolio</span>
-                </a>
-              </li>
-            </ul>
-          </nav>
-        </div>
+        <div class="masthead__capsule">
+          <div class="nav-left">
+            <a class="nav-brand" href="index.html">
+              <span class="nav-brand__badge" aria-hidden="true">W</span>
+              <span data-i18n="nav.brand">XINSEN WANG</span>
+              <span class="nav-brand__sub" data-i18n="nav.brandSub">// ARCHIVE</span>
+            </a>
+            <nav aria-label="Primary Navigation">
+              <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav.about">Profile</a></li>
+                <li><a href="#news" data-i18n="nav.news">Dispatch</a></li>
+                <li><a href="#publications" data-i18n="nav.publications">Paper Wall</a></li>
+                <li><a href="#educations" data-i18n="nav.educations">Timeline</a></li>
+                <li><a href="#awards" data-i18n="nav.awards">Honors</a></li>
+              </ul>
+            </nav>
+          </div>
 
-        <div class="nav-right">
-          <button type="button" class="lighting-toggle" title="Toggle Gallery Lighting (4300K / 5400K)">
-            <i class="lighting-toggle__dot" aria-hidden="true"></i>
-            <span>4300K Warm</span>
-          </button>
+          <div class="nav-right">
+            <button type="button" class="lighting-toggle" title="Toggle Gallery Lighting (4300K / 5400K)">
+              <i class="lighting-toggle__dot" aria-hidden="true"></i>
+              <span>4300K Warm</span>
+            </button>
 
-          <button type="button" class="lang-toggle" aria-label="Switch Language">
-            <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
-            <span class="lang-toggle__opt" data-lang="zh">中文</span>
-          </button>
+            <button type="button" class="lang-toggle" aria-label="Switch Language">
+              <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
+              <span class="lang-toggle__opt" data-lang="zh">中文</span>
+            </button>
 
-          <button type="button" class="nav-mobile-btn" aria-label="Toggle Menu" aria-expanded="false">
-            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-          </button>
+            <a class="nav-cta-pill" href="portfolio.html">
+              <span data-i18n="nav.portfolio">Portfolio</span>
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <button type="button" class="nav-mobile-btn" aria-label="Toggle Menu" aria-expanded="false">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+          </div>
         </div>
       </div>
     </header>
@@ -95,99 +96,86 @@
                 </div>
               </div>
 
-              <div class="curator-identity">
-                <h1 class="curator-name">
-                  <span data-i18n="sidebar.name">Xinsen Wang</span>
+              <!-- Engraved Museum Cardstock Nameplate -->
+              <div class="curator-nameplate tactile-cardstock">
+                <div class="curator-name-row">
+                  <h1 class="curator-name" data-i18n="sidebar.name">Xinsen Wang</h1>
                   <span class="curator-name-sub" data-i18n="sidebar.nameSub">汪鑫森</span>
-                </h1>
+                </div>
                 <p class="curator-affil" data-i18n="sidebar.affil">Inner Mongolia University of Technology · Xi'an Jiaotong University</p>
 
                 <ul class="curator-links">
                   <li>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span class="curator-links__tag">LOC</span>
                     <span data-i18n="sidebar.location">Hohhot / Xi'an, China</span>
                   </li>
                   <li>
-                    <a href="mailto:20251100487@imut.edu.cn">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                      <span>20251100487@imut.edu.cn</span>
-                    </a>
+                    <span class="curator-links__tag">MAIL</span>
+                    <a href="mailto:20251100487@imut.edu.cn">20251100487@imut.edu.cn</a>
                   </li>
                   <li>
-                    <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                      <span data-i18n="sidebar.github">GitHub</span>
-                    </a>
+                    <span class="curator-links__tag">CODE</span>
+                    <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer" data-i18n="sidebar.github">GitHub</a>
                   </li>
                   <li>
-                    <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-                      <span data-i18n="sidebar.scholar">Google Scholar</span>
-                    </a>
+                    <span class="curator-links__tag">CITE</span>
+                    <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer" data-i18n="sidebar.scholar">Google Scholar</a>
                   </li>
                   <li class="curator-links__accent">
-                    <a href="wall.html">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M7 7v11a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V7"/><path d="M9 4v3M15 4v3"/></svg>
-                      <span data-i18n="sidebar.fullWall">Full-Hall Paper Wall</span>
-                    </a>
+                    <span class="curator-links__tag">HALL</span>
+                    <a href="wall.html" data-i18n="sidebar.fullWall">Full-Hall Paper Wall ↗</a>
                   </li>
                   <li class="curator-links__accent">
-                    <a href="portfolio.html">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-                      <span data-i18n="sidebar.portfolio">Architectural Portfolio</span>
-                    </a>
+                    <span class="curator-links__tag">ARCH</span>
+                    <a href="portfolio.html" data-i18n="sidebar.portfolio">Architectural Portfolio →</a>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <!-- Right Side: Concise Justified Intro + 3 Pinned Archival Index Cards -->
+            <!-- Right Side: Wall Statement + 3 Physical Archival Index Slips + Stamped Specimen Labels -->
             <div class="curator-main">
               <p class="about-kicker" data-i18n="about.kicker">CURATORIAL PROFILE · ARCHITECTURE &amp; CLIMATE RESEARCH</p>
               <p class="about-lead" data-i18n-html="about.short"></p>
 
               <div class="index-cards-grid">
-                <div class="pinned-index-card tactile-cardstock">
-                  <img class="hw-pin" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
-                  <span class="index-card__label" data-i18n="card.1.label">M.Arch. · 2025–2028</span>
-                  <span class="index-card__title" data-i18n="card.1.title">Inner Mongolia Univ. of Tech.</span>
-                  <span class="index-card__sub" data-i18n="card.1.sub">Regional Green Architecture Laboratory, School of Architecture</span>
+                <div class="archival-slip tactile-cardstock">
+                  <img class="archival-slip__tape" src="./assets/hardware/tape-kraft.png" alt="" aria-hidden="true" draggable="false" />
+                  <div class="archival-slip__head">
+                    <span class="archival-slip__code" data-i18n="card.1.label">M.Arch. · 2025–2028</span>
+                    <span class="archival-slip__num">I</span>
+                  </div>
+                  <span class="archival-slip__title" data-i18n="card.1.title">Inner Mongolia Univ. of Tech.</span>
+                  <span class="archival-slip__sub" data-i18n="card.1.sub">Regional Green Architecture Laboratory, School of Architecture</span>
                 </div>
-                <div class="pinned-index-card tactile-cardstock">
-                  <img class="hw-pin" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" />
-                  <span class="index-card__label" data-i18n="card.2.label">Exchange · 2026–2028</span>
-                  <span class="index-card__title" data-i18n="card.2.title">Xi'an Jiaotong University</span>
-                  <span class="index-card__sub" data-i18n="card.2.sub">Thermal Comfort Research Group, Human Settlements &amp; Civil Eng.</span>
+
+                <div class="archival-slip tactile-cardstock">
+                  <img class="archival-slip__tape" src="./assets/hardware/tape-blue.png" alt="" aria-hidden="true" draggable="false" />
+                  <div class="archival-slip__head">
+                    <span class="archival-slip__code" data-i18n="card.2.label">Exchange · 2026–2028</span>
+                    <span class="archival-slip__num">II</span>
+                  </div>
+                  <span class="archival-slip__title" data-i18n="card.2.title">Xi'an Jiaotong University</span>
+                  <span class="archival-slip__sub" data-i18n="card.2.sub">Thermal Comfort Research Group, Human Settlements &amp; Civil Eng.</span>
                 </div>
-                <div class="pinned-index-card tactile-cardstock">
-                  <img class="hw-pin" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
-                  <span class="index-card__label" data-i18n="card.3.label">Research Archive</span>
-                  <span class="index-card__title" data-i18n="card.3.title">3 Journal Papers (2026)</span>
-                  <span class="index-card__sub" data-i18n="card.3.sub">BIPV Yield ML · Historic Facade AI · Urban Thermal Comfort</span>
+
+                <div class="archival-slip tactile-cardstock">
+                  <img class="hw-pin archival-slip__pin" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" draggable="false" />
+                  <div class="archival-slip__head">
+                    <span class="archival-slip__code" data-i18n="card.3.label">Research Archive</span>
+                    <span class="archival-slip__num">III</span>
+                  </div>
+                  <span class="archival-slip__title" data-i18n="card.3.title">3 Journal Papers (2026)</span>
+                  <span class="archival-slip__sub" data-i18n="card.3.sub">BIPV Yield ML · Historic Facade AI · Urban Thermal Comfort</span>
                 </div>
               </div>
 
-              <div class="specimen-tags">
-                <span class="specimen-tag">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>
-                  <span data-i18n="interests.arch">Architecture</span>
-                </span>
-                <span class="specimen-tag">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
-                  <span data-i18n="interests.comfort">Thermal Comfort</span>
-                </span>
-                <span class="specimen-tag">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
-                  <span data-i18n="interests.cities">Cities</span>
-                </span>
-                <span class="specimen-tag">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
-                  <span data-i18n="interests.thermal">Thermal Environment</span>
-                </span>
-                <span class="specimen-tag">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"/></svg>
-                  <span data-i18n="interests.climate">Climate Change</span>
-                </span>
+              <div class="specimen-strip">
+                <span class="specimen-label"><span class="specimen-label__idx">01</span><span data-i18n="interests.arch">Architecture</span></span>
+                <span class="specimen-label"><span class="specimen-label__idx">02</span><span data-i18n="interests.comfort">Thermal Comfort</span></span>
+                <span class="specimen-label"><span class="specimen-label__idx">03</span><span data-i18n="interests.cities">Cities</span></span>
+                <span class="specimen-label"><span class="specimen-label__idx">04</span><span data-i18n="interests.thermal">Thermal Environment</span></span>
+                <span class="specimen-label"><span class="specimen-label__idx">05</span><span data-i18n="interests.climate">Climate Change</span></span>
               </div>
             </div>
           </div>

@@ -30,8 +30,8 @@ window.SITE_DATA = {
       "sidebar.email": "20251100487@imut.edu.cn",
       "sidebar.github": "GitHub",
       "sidebar.scholar": "Google Scholar",
-      "sidebar.portfolio": "Architectural Portfolio",
-      "sidebar.fullWall": "Full-Hall Paper Wall",
+      "sidebar.portfolio": "Architectural Portfolio →",
+      "sidebar.fullWall": "Full-Hall Paper Wall ↗",
       "sidebar.plateCaption": "CURATORIAL ARCHIVE · NO. 01",
 
       "about.kicker": "CURATORIAL PROFILE · ARCHITECTURE & CLIMATE RESEARCH",
@@ -191,8 +191,8 @@ window.SITE_DATA = {
       "sidebar.email": "20251100487@imut.edu.cn",
       "sidebar.github": "GitHub",
       "sidebar.scholar": "谷歌学术",
-      "sidebar.portfolio": "建筑作品集展厅",
-      "sidebar.fullWall": "全景论文展示墙",
+      "sidebar.portfolio": "建筑作品集展厅 →",
+      "sidebar.fullWall": "全景论文展示墙 ↗",
       "sidebar.plateCaption": "个人档案展签 · NO. 01",
 
       "about.kicker": "策展人档案 · 建筑与气候环境研究",

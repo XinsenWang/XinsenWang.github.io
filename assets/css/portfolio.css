@@ -46,7 +46,7 @@
 }
 
 .portfolio-hero__title span {
-  color: var(--accent-klein);
+  color: var(--accent-terracotta);
 }
 
 .portfolio-hero__desc {
@@ -150,18 +150,18 @@
   gap: 7px;
   padding: 6px 14px;
   border-radius: 999px;
-  border: 1px solid var(--accent-klein-border);
-  background: var(--accent-klein-soft);
-  color: var(--accent-klein);
+  border: 1px solid rgba(35, 31, 26, 0.16);
+  background: rgba(252, 250, 246, 0.82);
+  color: var(--ink-primary);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 11.8px;
   font-weight: 600;
 }
 
 .book-open-btn:hover {
-  background: var(--accent-klein);
-  border-color: var(--accent-klein);
-  color: #ffffff;
+  background: var(--accent-charcoal);
+  border-color: var(--accent-charcoal);
+  color: #faf8f3;
 }
 
 .view-switcher {
@@ -309,8 +309,8 @@
   right: 9px;
   padding: 2px 8px;
   border-radius: 2px;
-  background: rgba(20, 59, 140, 0.88);
-  color: #ffffff;
+  background: rgba(142, 90, 59, 0.90);
+  color: #fdf9f5;
   font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 600;

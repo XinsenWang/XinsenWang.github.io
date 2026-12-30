@@ -61,7 +61,7 @@ body.is-reader-open .gallery-viewport {
   position: relative;
   z-index: 4;
   margin-left: var(--concrete-width);
-  padding: 36px var(--wall-pad-x) 22px;
+  padding: 86px var(--wall-pad-x) 22px;
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;

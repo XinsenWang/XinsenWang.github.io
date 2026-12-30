@@ -1108,14 +1108,14 @@
 }
 
 .dossier-action-btn--primary {
-  background: var(--accent-klein);
-  color: #ffffff;
-  border-color: var(--accent-klein);
+  background: #1f1d1a;
+  color: #faf8f3;
+  border-color: #1f1d1a;
 }
 
 .dossier-action-btn--primary:hover {
-  background: var(--accent-klein-hover);
-  border-color: var(--accent-klein-hover);
+  background: #35322d;
+  border-color: #35322d;
   color: #ffffff;
 }
 
