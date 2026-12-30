@@ -315,7 +315,7 @@
 
 .archival-slip {
   position: relative;
-  padding: 18px 15px 14px;
+  padding: 20px 16px 15px;
   display: flex;
   flex-direction: column;
   gap: 5px;
@@ -350,9 +350,9 @@
   transition: transform 0.42s var(--ease-pendulum), opacity 0.42s ease;
 }
 
-.archival-slip:nth-child(1) { transform: rotate(-0.45deg); }
-.archival-slip:nth-child(2) { transform: rotate(0.32deg); }
-.archival-slip:nth-child(3) { transform: rotate(-0.28deg); }
+.archival-slip:nth-child(1) { transform: rotate(-0.35deg); }
+.archival-slip:nth-child(2) { transform: rotate(0.24deg); }
+.archival-slip:nth-child(3) { transform: rotate(-0.22deg); }
 
 .archival-slip:hover {
   transform: rotate(0deg) translateY(-3px);
