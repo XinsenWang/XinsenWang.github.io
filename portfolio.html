@@ -1,107 +1,152 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lighting="gallery-warm">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Architectural Portfolio / Xinsen WANG</title>
-  <meta name="description" content="Architectural portfolio of Xinsen Wang (汪鑫森) — 9 curated architectural works and 40 high-resolution exhibition plates (2020–2025)." />
+  <title>Architectural Portfolio / Xinsen Wang</title>
+  <meta name="description" content="Tactile studio pin-up architectural portfolio of Xinsen Wang (汪鑫森) — 9 architectural works and 40 high-resolution exhibition plates (2020–2025)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/gallery-tokens.css" />
+  <link rel="stylesheet" href="assets/css/paper-wall.css" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/portfolio.css" />
 </head>
 <body data-page="portfolio">
-  <!-- Sticky Top Masthead -->
-  <header class="masthead">
-    <div class="masthead__inner">
-      <div class="nav-left">
-        <a class="nav-brand" href="index.html">
-          <span class="nav-brand__dot" aria-hidden="true"></span>
-          <span data-i18n="nav.brand">Homepage</span>
-        </a>
-        <nav aria-label="Primary Navigation">
-          <ul class="nav-links">
-            <li><a href="index.html#about" data-i18n="nav.about">About Me</a></li>
-            <li><a href="index.html#news" data-i18n="nav.news">News</a></li>
-            <li><a href="index.html#publications" data-i18n="nav.publications">Publications</a></li>
-            <li><a href="index.html#educations" data-i18n="nav.educations">Educations</a></li>
-            <li><a href="index.html#awards" data-i18n="nav.awards">Honors &amp; Awards</a></li>
-            <li>
-              <a class="nav-portfolio-link is-active" href="portfolio.html">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-                <span data-i18n="nav.portfolio">Portfolio</span>
-              </a>
-            </li>
-          </ul>
-        </nav>
-      </div>
+  <!-- Layer 1: Unified Overhead 75-deg Track Spotlight Lighting Field -->
+  <div class="lighting-overlay" aria-hidden="true"></div>
 
-      <div class="nav-right">
-        <button type="button" class="lang-toggle" aria-label="Switch Language">
-          <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
-          <span class="lang-toggle__opt" data-lang="zh">中文</span>
-        </button>
+  <!-- Layer 0..5: Continuous Physical Exhibition Hall -->
+  <div class="exhibition-shell">
+    <!-- Layer 0b: Left Structural Fair-Faced Shimizu Concrete Column -->
+    <aside class="concrete-column" aria-hidden="true"></aside>
 
-        <button type="button" class="nav-mobile-btn" aria-label="Toggle Menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- Portfolio Editorial Hero -->
-    <section class="portfolio-hero">
-      <div class="portfolio-hero__eyebrow" data-i18n="port.eyebrow">Architectural Monograph · 2020 — 2025</div>
-      <div class="portfolio-hero__grid">
-        <h1 class="portfolio-hero__title" data-i18n-html="port.title">Spatial Inquiry &amp; <span>Architectural</span> Portfolio</h1>
-        <p class="portfolio-hero__desc" data-i18n="port.desc"></p>
-      </div>
-      <div class="portfolio-hero__metrics">
-        <div class="metric-item">
-          <span class="metric-item__val">09<span>+</span></span>
-          <span class="metric-item__label" data-i18n="port.m1.label">Curated Projects</span>
+    <!-- Layer 6: Frosted Museum Glass Navigation Masthead -->
+    <header class="masthead">
+      <div class="masthead__inner">
+        <div class="nav-left">
+          <a class="nav-brand" href="index.html">
+            <span class="nav-brand__badge" aria-hidden="true">W</span>
+            <span data-i18n="nav.brand">XINSEN WANG</span>
+            <span class="nav-brand__sub" data-i18n="nav.brandSub">// ARCHIVE</span>
+          </a>
+          <nav aria-label="Primary Navigation">
+            <ul class="nav-links">
+              <li><a href="index.html#about" data-i18n="nav.about">Profile</a></li>
+              <li><a href="index.html#news" data-i18n="nav.news">Dispatch</a></li>
+              <li><a href="index.html#publications" data-i18n="nav.publications">Paper Wall</a></li>
+              <li><a href="index.html#educations" data-i18n="nav.educations">Timeline</a></li>
+              <li><a href="index.html#awards" data-i18n="nav.awards">Honors</a></li>
+              <li>
+                <a class="nav-pill-link is-active" href="portfolio.html">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                  <span data-i18n="nav.portfolio">Portfolio</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
         </div>
-        <div class="metric-item">
-          <span class="metric-item__val">40</span>
-          <span class="metric-item__label" data-i18n="port.m2.label">Exhibition Plates</span>
-        </div>
-        <div class="metric-item">
-          <span class="metric-item__val">20</span>
-          <span class="metric-item__label" data-i18n="port.m3.label">Competition Awards</span>
+
+        <div class="nav-right">
+          <button type="button" class="lighting-toggle" title="Toggle Gallery Lighting (4300K / 5400K)">
+            <i class="lighting-toggle__dot" aria-hidden="true"></i>
+            <span>4300K Warm</span>
+          </button>
+
+          <button type="button" class="lang-toggle" aria-label="Switch Language">
+            <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
+            <span class="lang-toggle__opt" data-lang="zh">中文</span>
+          </button>
+
+          <button type="button" class="nav-mobile-btn" aria-label="Toggle Menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
         </div>
       </div>
-    </section>
+    </header>
 
-    <!-- Filter & View Toolbar -->
-    <section class="portfolio-toolbar" aria-label="Portfolio Controls">
-      <div class="filter-pills">
-        <button type="button" class="filter-pill is-active" data-category="all" data-i18n="port.filter.all">All Works (9)</button>
-        <button type="button" class="filter-pill" data-category="green" data-i18n="port.filter.green">Green &amp; Climate</button>
-        <button type="button" class="filter-pill" data-category="cultural" data-i18n="port.filter.cultural">Cultural &amp; Heritage</button>
-        <button type="button" class="filter-pill" data-category="urban" data-i18n="port.filter.urban">Urban &amp; High-Rise</button>
-        <button type="button" class="filter-pill" data-category="speculative" data-i18n="port.filter.speculative">Space &amp; Conceptual</button>
-      </div>
+    <main>
+      <!-- Portfolio Editorial Hero -->
+      <section class="wall-band portfolio-hero-band">
+        <div class="concrete-marker" aria-hidden="true">
+          <span class="concrete-marker-code">01–09</span>
+          <span class="concrete-marker-sub">PIN-UP</span>
+        </div>
 
-      <div class="toolbar-right">
-        <button type="button" class="profile-link-btn" id="open-full-book-btn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-          <span data-i18n="port.bookBtn">Full 40-Plate Book</span>
-        </button>
+        <div class="wall-section-inner">
+          <div class="portfolio-hero__eyebrow" data-i18n="port.eyebrow">ARCHITECTURAL PIN-UP ARCHIVE · 2020 — 2025</div>
+          <div class="portfolio-hero__grid">
+            <h1 class="portfolio-hero__title" data-i18n-html="port.title">Spatial Inquiry &amp; <span>Architectural</span> Monograph</h1>
+            <p class="portfolio-hero__desc" data-i18n="port.desc"></p>
+          </div>
+          <div class="portfolio-hero__metrics">
+            <div class="metric-chip">
+              <span class="metric-chip__val">09<span>+</span></span>
+              <span class="metric-chip__label" data-i18n="port.m1.label">Curated Projects</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip__val">40</span>
+              <span class="metric-chip__label" data-i18n="port.m2.label">Exhibition Plates</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip__val">20</span>
+              <span class="metric-chip__label" data-i18n="port.m3.label">Competition Awards</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <div class="view-switcher" role="group" aria-label="Layout Mode">
-          <button type="button" class="view-btn is-active" data-view="grid" data-i18n="port.view.grid">Gallery</button>
-          <button type="button" class="view-btn" data-view="index" data-i18n="port.view.index">Index</button>
+      <!-- Filter Toolbar & Studio Pin-Up Boards -->
+      <section class="wall-band gallery-band">
+        <div class="concrete-marker" style="top: 96px;" aria-hidden="true">
+          <span class="concrete-marker-code">40 PP</span>
+          <span class="concrete-marker-sub">PLATES</span>
+        </div>
+
+        <div class="wall-section-inner">
+          <div class="portfolio-toolbar" aria-label="Portfolio Controls">
+            <div class="filter-pills">
+              <button type="button" class="filter-pill is-active" data-category="all" data-i18n="port.filter.all">All Works (9)</button>
+              <button type="button" class="filter-pill" data-category="green" data-i18n="port.filter.green">Green &amp; Climate</button>
+              <button type="button" class="filter-pill" data-category="cultural" data-i18n="port.filter.cultural">Cultural &amp; Heritage</button>
+              <button type="button" class="filter-pill" data-category="urban" data-i18n="port.filter.urban">Urban &amp; High-Rise</button>
+              <button type="button" class="filter-pill" data-category="speculative" data-i18n="port.filter.speculative">Space &amp; Conceptual</button>
+            </div>
+
+            <div class="toolbar-right">
+              <button type="button" class="book-open-btn" id="open-full-book-btn">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                <span data-i18n="port.bookBtn">Full 40-Plate Book</span>
+              </button>
+
+              <div class="view-switcher" role="group" aria-label="Layout Mode">
+                <button type="button" class="view-btn is-active" data-view="grid" data-i18n="port.view.grid">Pin-Up Wall</button>
+                <button type="button" class="view-btn" data-view="index" data-i18n="port.view.index">Ledger Index</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="portfolio-gallery-grid" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span data-i18n="footer.copy">© 2026 Xinsen Wang · Tactile Research &amp; Architecture Archive · Hosted on GitHub Pages.</span>
+        <div class="site-footer__links">
+          <a href="index.html" data-i18n="nav.backHome">← Homepage</a>
+          <a href="wall.html" data-i18n="nav.publications">Paper Wall</a>
+          <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="mailto:20251100487@imut.edu.cn">Email</a>
         </div>
       </div>
-    </section>
+    </footer>
+  </div>
 
-    <!-- Architectural Gallery Grid -->
-    <section class="gallery-grid" id="portfolio-gallery-grid" aria-live="polite"></section>
-  </main>
-
-  <!-- Immersive Full-Screen Exhibition Lightbox -->
+  <!-- Archival Dark Light-Table Viewer Modal -->
   <div class="lightbox" id="exhibition-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
     <div class="lightbox__header">
       <div class="lightbox__title-group">
@@ -124,11 +169,11 @@
     <div class="lightbox__main">
       <div class="lightbox__stage">
         <button type="button" class="lightbox__arrow lightbox__arrow--prev" id="lb-prev" aria-label="Previous plate">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
-        <img class="lightbox__img" id="lb-img" src="" alt="" />
+        <img class="lightbox__img" id="lb-img" alt="" />
         <button type="button" class="lightbox__arrow lightbox__arrow--next" id="lb-next" aria-label="Next plate">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"/></svg>
         </button>
       </div>
 
@@ -149,8 +194,8 @@
           <span class="lightbox__meta-label" data-i18n="port.lb.narrative">Architectural Statement</span>
           <span class="lightbox__meta-val" id="lb-narrative"></span>
         </div>
-        <div class="lightbox__meta-row" style="margin-top:auto; padding-top:12px; border-top:1px solid rgba(255,255,255,0.1);">
-          <span class="lightbox__meta-label" data-i18n="port.lb.hint">Use ← / → keys to navigate plates · Click image to zoom</span>
+        <div class="lightbox__meta-row" style="margin-top:auto; padding-top:12px; border-top:1px solid var(--line-subtle);">
+          <span class="lightbox__meta-label" data-i18n="port.lb.hint">Use ← / → keys to navigate plates · Click drawing to zoom</span>
         </div>
       </aside>
     </div>
@@ -158,17 +203,8 @@
     <div class="lightbox__thumbs" id="lb-thumbs"></div>
   </div>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <span data-i18n="footer.copy">© 2026 Xinsen WANG. Hosted on GitHub Pages.</span>
-      <div class="site-footer__links">
-        <a href="index.html" data-i18n="nav.brand">Homepage</a>
-        <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-        <a href="mailto:20251100487@imut.edu.cn">Email</a>
-      </div>
-    </div>
-  </footer>
+  <!-- Toast -->
+  <div id="gallery-toast" class="gallery-toast" role="status" aria-live="polite"></div>
 
   <script src="assets/js/i18n-data.js"></script>
   <script src="assets/js/main.js"></script>

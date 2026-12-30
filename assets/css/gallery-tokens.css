@@ -1,0 +1,670 @@
+/* ==========================================================================
+   Unified 7-Layer Physical Exhibition Space — Tokens, Concrete Column,
+   Mineral Plaster Wall, 75-deg Track Lighting & Frosted Museum Glass Nav
+   ========================================================================== */
+
+:root {
+  /* Modern Architectural Sans-Serif + Drafting Monospace */
+  --font-display: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* Spatial Architecture */
+  --concrete-width: 88px;
+  --content-max: 1120px;
+  --wall-pad-x: clamp(22px, 3.6vw, 48px);
+
+  /* Unified 75-deg Top-Front Track Spotlight Shadow Vector */
+  --shadow-dir-x: 2px;
+  --shadow-dir-y: 10px;
+
+  /* Lighting Palette — Default: 4300K Gallery Warm */
+  --wall-base-tint: #efece6;
+  --concrete-base-tint: #aaa8a2;
+  --spot-color-core: rgba(255, 246, 228, 0.25);
+  --spot-color-mid: rgba(255, 241, 214, 0.10);
+  --ambient-top-glow: rgba(255, 248, 232, 0.22);
+  --ambient-bottom-vignette: rgba(36, 30, 22, 0.15);
+  --ambient-side-vignette: rgba(32, 27, 21, 0.08);
+  --wall-tint-overlay: rgba(255, 241, 218, 0.06);
+
+  /* Tactile Materials & Ink */
+  --ink-primary: #1c1b19;
+  --ink-secondary: #4a4640;
+  --ink-muted: #7b756d;
+  --cardstock-bg: #fcfbf8;
+  --cardstock-border: rgba(35, 31, 26, 0.13);
+  --paper-base: #fbfaf7;
+  --line-subtle: rgba(35, 31, 26, 0.11);
+  --line-strong: rgba(35, 31, 26, 0.22);
+
+  /* Museum Pigment Accents: Architectural Cobalt/Klein Ink + Studio Bronze */
+  --accent-klein: #143b8c;
+  --accent-klein-hover: #0c2a6b;
+  --accent-klein-soft: rgba(20, 59, 140, 0.09);
+  --accent-klein-border: rgba(20, 59, 140, 0.26);
+  --accent-bronze: #8e5a3b;
+  --accent-bronze-soft: rgba(142, 90, 59, 0.12);
+
+  /* Morandi Washi Tape Pigments */
+  --washi-terracotta-bg: rgba(176, 94, 76, 0.92);
+  --washi-terracotta-ink: #fdf9f5;
+  --washi-ochre-bg: rgba(182, 146, 86, 0.92);
+  --washi-ochre-ink: #fdfbf5;
+  --washi-slate-bg: rgba(46, 82, 134, 0.92);
+  --washi-slate-ink: #f6f9fd;
+  --washi-sage-bg: rgba(104, 125, 105, 0.92);
+  --washi-sage-ink: #f7faf7;
+  --washi-plum-bg: rgba(126, 98, 116, 0.92);
+  --washi-plum-ink: #faf6f9;
+  --washi-charcoal-bg: rgba(58, 56, 53, 0.92);
+  --washi-charcoal-ink: #f6f5f2;
+
+  /* Frosted Museum Glass */
+  --glass-bg: rgba(248, 246, 241, 0.80);
+  --glass-border: rgba(35, 31, 26, 0.11);
+  --glass-shadow: 0 12px 32px -10px rgba(22, 18, 14, 0.18), 0 2px 6px rgba(22, 18, 14, 0.06);
+  --glass-hover: rgba(35, 31, 26, 0.06);
+
+  /* Physical Easing Curves */
+  --ease-pendulum: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-flip-in: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-flip-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-Index Hierarchy */
+  --z-wall: 0;
+  --z-lighting: 10;
+  --z-cable: 20;
+  --z-paper: 30;
+  --z-clips: 40;
+  --z-plaque: 50;
+  --z-nav: 120;
+  --z-reader: 500;
+  --z-modal: 700;
+  --z-toast: 900;
+}
+
+/* 5400K Crisp Daylight Museum Atmosphere */
+[data-lighting="daylight-museum"] {
+  --wall-base-tint: #f3f3f1;
+  --concrete-base-tint: #b0b2b4;
+  --spot-color-core: rgba(255, 255, 255, 0.30);
+  --spot-color-mid: rgba(240, 246, 255, 0.12);
+  --ambient-top-glow: rgba(252, 254, 255, 0.26);
+  --ambient-bottom-vignette: rgba(24, 28, 34, 0.10);
+  --ambient-side-vignette: rgba(24, 28, 34, 0.05);
+  --wall-tint-overlay: rgba(232, 241, 252, 0.08);
+  --glass-bg: rgba(250, 251, 253, 0.84);
+  --accent-klein: #002fa7;
+  --accent-klein-hover: #002178;
+  --accent-klein-soft: rgba(0, 47, 167, 0.08);
+  --accent-klein-border: rgba(0, 47, 167, 0.28);
+  --accent-bronze: #3f5c73;
+  --accent-bronze-soft: rgba(63, 92, 115, 0.12);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--wall-base-tint);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.66;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--accent-klein);
+  text-decoration: none;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+a:hover {
+  color: var(--accent-klein-hover);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: var(--accent-klein);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-klein);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Layer 0: Continuous Architectural Plaster Wall & Shimizu Concrete Column
+   ========================================================================== */
+.exhibition-shell {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--wall-base-tint);
+  background-image: url("../textures/wall-plaster.webp");
+  background-repeat: repeat;
+  background-size: 512px 512px;
+  transition: filter 0.42s var(--ease-flip-in), background-color 0.4s ease;
+}
+
+body.is-reader-open .exhibition-shell {
+  filter: brightness(0.68) blur(4px);
+}
+
+/* Layer 0b: Left Structural Fair-Faced Shimizu Concrete Column */
+.concrete-column {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: var(--concrete-width);
+  z-index: 2;
+  background-color: var(--concrete-base-tint);
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0.02) 16%,
+      rgba(0, 0, 0, 0.02) 78%,
+      rgba(0, 0, 0, 0.16) 98%,
+      rgba(22, 20, 18, 0.42) 100%
+    ),
+    url("../textures/wall-concrete.webp");
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 100%, 384px 384px;
+  border-right: 1px solid rgba(38, 35, 31, 0.46);
+  box-shadow:
+    inset -2px 0 3px rgba(255, 255, 255, 0.12),
+    6px 0 14px -2px rgba(25, 21, 17, 0.24),
+    14px 0 26px -6px rgba(25, 21, 17, 0.12);
+}
+
+/* Formwork Tie-Holes Along Shimizu Concrete Column */
+.concrete-column::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle at 50% 50%,
+    rgba(28, 26, 24, 0.28) 0 3.1px,
+    rgba(255, 255, 255, 0.17) 3.3px 4.3px,
+    transparent 4.5px
+  );
+  background-size: var(--concrete-width) 260px;
+  background-position: 0 92px;
+  opacity: 0.56;
+  pointer-events: none;
+}
+
+/* Architectural Horizontal Formwork Seam Reveals */
+.concrete-column::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    180deg,
+    transparent 0 519px,
+    rgba(25, 23, 21, 0.15) 519px 520px,
+    rgba(255, 255, 255, 0.12) 520px 521px
+  );
+  pointer-events: none;
+}
+
+/* Layer 1: Unified Overhead 75-deg Track Spotlight Field */
+.lighting-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-lighting);
+  pointer-events: none;
+  background-image:
+    radial-gradient(ellipse 30% 42% at 22% -4%, var(--spot-color-core) 0%, var(--spot-color-mid) 46%, transparent 78%),
+    radial-gradient(ellipse 32% 45% at 52% -6%, var(--spot-color-core) 0%, var(--spot-color-mid) 48%, transparent 80%),
+    radial-gradient(ellipse 30% 42% at 82% -4%, var(--spot-color-core) 0%, var(--spot-color-mid) 46%, transparent 78%),
+    linear-gradient(
+      180deg,
+      var(--ambient-top-glow) 0%,
+      var(--wall-tint-overlay) 22%,
+      transparent 55%,
+      var(--ambient-bottom-vignette) 100%
+    ),
+    radial-gradient(ellipse 92% 85% at 52% 44%, transparent 62%, var(--ambient-side-vignette) 100%);
+  transition: opacity 0.45s ease;
+}
+
+/* ==========================================================================
+   Layer 6: Top Frosted Museum Glass Navigation Masthead
+   ========================================================================== */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-nav);
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid var(--glass-border);
+  box-shadow: 0 4px 20px -8px rgba(22, 18, 14, 0.12);
+}
+
+.masthead__inner {
+  margin-left: var(--concrete-width);
+  max-width: calc(var(--content-max) + var(--wall-pad-x) * 2);
+  padding: 11px var(--wall-pad-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-width: 0;
+}
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-primary);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.nav-brand__badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  background: #1d1b18;
+  color: #faf8f3;
+  display: inline-grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 2px 5px rgba(18, 15, 11, 0.25);
+}
+
+.nav-brand__sub {
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  position: relative;
+  color: var(--ink-secondary);
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 4px 0;
+  white-space: nowrap;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: var(--accent-klein);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.is-active {
+  color: var(--accent-klein);
+}
+
+.nav-links a:hover::after,
+.nav-links a.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-pill-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px !important;
+  border: 1px solid var(--cardstock-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.62);
+  color: var(--ink-primary) !important;
+  font-weight: 600 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 2px 5px rgba(20, 17, 13, 0.06);
+}
+
+.nav-pill-link::after {
+  display: none !important;
+}
+
+.nav-pill-link:hover,
+.nav-pill-link.is-active {
+  background: #1e1c19 !important;
+  border-color: #1e1c19 !important;
+  color: #faf8f3 !important;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Tactile Lighting Atmosphere Toggle */
+.lighting-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid var(--cardstock-border);
+  background: rgba(255, 255, 255, 0.54);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.lighting-toggle:hover {
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--ink-primary);
+}
+
+.lighting-toggle__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d8a25e;
+  box-shadow: 0 0 6px rgba(216, 162, 94, 0.7);
+}
+
+[data-lighting="daylight-museum"] .lighting-toggle__dot {
+  background: #5a89c9;
+  box-shadow: 0 0 6px rgba(90, 137, 201, 0.7);
+}
+
+/* Bilingual Toggle */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  height: 30px;
+  border: 1px solid var(--cardstock-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.52);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  gap: 2px;
+}
+
+.lang-toggle__opt {
+  padding: 3px 9px;
+  border-radius: 999px;
+  color: var(--ink-muted);
+  line-height: 1.2;
+  transition: all 0.16s ease;
+}
+
+.lang-toggle__opt.is-active {
+  background: var(--accent-klein);
+  color: #ffffff;
+}
+
+.nav-mobile-btn {
+  display: none;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--cardstock-border);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--ink-primary);
+}
+
+/* ==========================================================================
+   Concrete Column Etched Elevation Markers
+   ========================================================================== */
+.wall-band {
+  position: relative;
+  width: 100%;
+}
+
+.concrete-marker {
+  position: absolute;
+  left: 0;
+  top: 28px;
+  width: var(--concrete-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 25;
+  pointer-events: none;
+  user-select: none;
+}
+
+.concrete-marker-code {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: rgba(30, 28, 25, 0.76);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.36),
+    0 -1px 0 rgba(18, 16, 14, 0.22);
+  padding: 3px 7px;
+  border-top: 1px solid rgba(36, 33, 29, 0.25);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(0, 0, 0, 0.05));
+  border-radius: 2px;
+}
+
+.concrete-marker-sub {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(38, 35, 31, 0.60);
+}
+
+/* Archival Cotton Rag Surface Utility */
+.tactile-cardstock {
+  position: relative;
+  background-color: var(--cardstock-bg);
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(240, 236, 228, 0.26)),
+    url("../textures/cardstock-rag.webp");
+  background-size: 100% 100%, 420px 420px;
+  border: 1px solid var(--cardstock-border);
+  border-radius: 3px;
+  box-shadow:
+    0 2px 3px rgba(22, 19, 14, 0.08),
+    0 10px 22px -8px rgba(22, 19, 14, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Physical Machined Pin Hardware Utility */
+.hw-pin {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 6;
+  filter: drop-shadow(1px 2.5px 2px rgba(18, 15, 11, 0.42));
+}
+
+.hw-pin--lg {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(1.5px 3.5px 3px rgba(18, 15, 11, 0.44));
+}
+
+/* Translucent Architectural Drafting Tape Utility */
+.hw-tape {
+  position: absolute;
+  width: 72px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  z-index: 8;
+  filter: drop-shadow(0 1.5px 2px rgba(20, 17, 13, 0.16));
+}
+
+/* Gallery Toast */
+.gallery-toast {
+  position: fixed;
+  top: 72px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-12px);
+  z-index: var(--z-toast);
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: rgba(24, 22, 20, 0.90);
+  color: #faf8f3;
+  font-size: 12.5px;
+  font-weight: 500;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s ease, transform 0.28s var(--ease-flip-in);
+}
+
+.gallery-toast.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Footer Architectural Plinth */
+.site-footer {
+  position: relative;
+  z-index: 5;
+  margin-left: var(--concrete-width);
+  border-top: 1px solid var(--line-subtle);
+  background: linear-gradient(180deg, rgba(245, 242, 236, 0.55), rgba(235, 231, 223, 0.78));
+  padding: 24px 0 32px;
+  font-size: 12.8px;
+  color: var(--ink-muted);
+}
+
+.site-footer__inner {
+  max-width: calc(var(--content-max) + var(--wall-pad-x) * 2);
+  padding: 0 var(--wall-pad-x);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.site-footer__links a {
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+.site-footer__links a:hover {
+  color: var(--accent-klein);
+}
+
+/* Responsive Concrete Column */
+@media (max-width: 1120px) {
+  :root {
+    --concrete-width: 68px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --concrete-width: 40px;
+  }
+
+  .nav-mobile-btn {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(250, 248, 244, 0.97);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 14px 20px 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    box-shadow: var(--glass-shadow);
+  }
+
+  .masthead.is-open .nav-links {
+    display: flex;
+  }
+
+  .lighting-toggle span {
+    display: none;
+  }
+
+  .concrete-marker-code {
+    font-size: 9px;
+    padding: 2px 3px;
+    letter-spacing: 0.04em;
+  }
+
+  .concrete-marker-sub {
+    display: none;
+  }
+}

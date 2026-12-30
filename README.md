@@ -1,30 +1,14 @@
-# Xinsen WANG (汪鑫森) — Academic Homepage & Architectural Portfolio
+# Xinsen Wang (汪鑫森) — Tactile Exhibition Homepage, Paper Wall & Architectural Portfolio
 
-Personal academic homepage and architectural portfolio for **Xinsen Wang**, built with a clean monochrome + International Klein Blue (`#002FA7`) aesthetic, pure sans-serif typography, instant EN/ZH bilingual switching, and a curated 40-plate architectural exhibition gallery.
+Personal academic homepage, physical hanging paper exhibition wall, and architectural pin-up portfolio for **Xinsen Wang**, built as a unified **7-layer physical architectural gallery** (Shimizu fair-faced concrete column, matte mineral plaster wall, 75° overhead track spotlights, tensioned stainless steel cable rails, matte-black binder clips, brushed steel/brass wall pins, translucent studio drafting tape, and 300gsm cotton rag cardstock plaques).
 
-## Live URL (GitHub Pages)
-Once deployed, your homepage will be live at:
-**`https://xinsenwang.github.io/`**
+## Pages
+- **`index.html`** — Academic Exhibition Homepage (Curatorial Profile, Pinned News Dispatch, Embedded Physical Paper Wall with silky FLIP PDF.js multi-page reader + Visual Abstracts switch, Academic Timeline, Archival Honors Ledger, and Architectural Portfolio Pin-Up preview).
+- **`wall.html`** — Full-Hall Panoramic Paper Wall (60%–140% zoom, horizontal panoramic drag strolling, keyword/year/journal filters, pure exhibition mode, and drag-and-drop local PDF preview).
+- **`portfolio.html`** — Architectural Studio Pin-Up Portfolio (9 curated projects, 40 high-resolution WebP exhibition plates, dark light-table viewer with zoom & keyboard navigation).
 
-## Quick Local Preview
-Run any static server in this folder, for example:
-```bash
-python -m http.server 8000
-```
-Then open `http://localhost:8000` in your browser.
-
-## Free Deployment on GitHub Pages (Step-by-Step)
-
-1. Log in to GitHub as **`XinsenWang`** and create a new **Public** repository named exactly:
-   `XinsenWang.github.io`
-2. Open PowerShell / Terminal in this folder (`F:\desktop\个人主页\XinsenWang.github.io`) and run:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: academic homepage and architectural portfolio"
-   git branch -M main
-   git remote add origin https://github.com/XinsenWang/XinsenWang.github.io.git
-   git push -u origin main
-   ```
-3. Go to your repository on GitHub → **Settings** → **Pages** → under **Build and deployment**, select **Deploy from a branch**, choose **`main`** / **`/ (root)`**, and click **Save**.
-4. Wait 1–2 minutes, then visit `https://xinsenwang.github.io/`!
+## Features
+- **4300K Warm Gallery / 5400K Daylight Museum** lighting toggle synced across all pages.
+- **Full EN / 中文** bilingual toggle synced across all pages.
+- **Silky FLIP Take-Down & PDF.js Multi-Page Archival Reader** with thumbnails, single/scroll modes, 2.4× magnifier loupe, graphical abstract preview, scannable DOI QR codes, and one-click BibTeX / APA / GB/T 7714 citations.
+- Zero-build pure static site ready for free GitHub Pages hosting at **`https://xinsenwang.github.io/`**.

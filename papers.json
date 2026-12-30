@@ -1,0 +1,173 @@
+{
+  "galleryTitle": "Published Research Archive",
+  "gallerySubtitle": "Exhibition Wall · Architecture, Thermal Comfort & Urban Energy Systems",
+  "owner": "Xinsen Wang",
+  "lightingMode": "gallery-warm",
+  "layoutMode": "continuous",
+  "papers": [
+    {
+      "id": "paper-2026-01",
+      "title": "Occlusion-aware machine learning for climate-adaptive BIPV facade yield prediction",
+      "authors": [
+        "Xinsen Wang",
+        "Buyin Aoqier*",
+        "Yunlei Liu",
+        "Guo Li",
+        "Guoqiang Xu"
+      ],
+      "affiliation": "School of Architecture, Inner Mongolia University of Technology, Hohhot, 010051, China",
+      "journal": "Results in Engineering",
+      "publisher": "Elsevier",
+      "year": 2026,
+      "volume": "Vol. 32, 113363",
+      "pages": "19 pp.",
+      "partition": "CAS Q2 / JCR Q1",
+      "impactFactor": "6.0",
+      "firstAuthor": true,
+      "badges": [
+        {
+          "text": "JCR Q1",
+          "tone": "terracotta",
+          "position": "top-right"
+        }
+      ],
+      "doi": "10.1016/j.rineng.2026.113363",
+      "pdfUrl": "./assets/papers/wang2026occlusion.pdf",
+      "firstPageImg": "./assets/covers/2026_bipv_p1.webp",
+      "graphicalAbstract": "./assets/images/papers/wang2026occlusion.jpg",
+      "scholarUrl": "https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ",
+      "tiltDeg": -0.35,
+      "keywords": [
+        "Building-integrated photovoltaics",
+        "Facade photovoltaics",
+        "Annual electricity yield prediction",
+        "Floor-dependent shading",
+        "Cross-city transfer",
+        "Explainable machine learning"
+      ],
+      "highlights": [
+        "12,080 simulated and converted facade BIPV records spanning 41 countries, 62 cities, and four Köppen climate groups.",
+        "ExtraTrees achieves 7.10% MAPE in five-fold city-grouped transfer (95% CI: 6.14%–8.28%) and 7.28% against Hohhot field measurements.",
+        "Cold-start batch evaluation for 1,000 design alternatives runs 4.92–5.21× faster than the physical reference workflow."
+      ],
+      "highlightsZh": [
+        "构建涵盖 41 国 62 城、四大柯本气候区共 12,080 条记录的立面 BIPV 混合基准数据集。",
+        "ExtraTrees 在五折跨城分组验证中取得 7.10% MAPE（95% CI: 6.14%–8.28%），呼和浩特实测误差 7.28%。",
+        "1,000 个设计方案的冷启动批量评估速度较物理参考流程提升 4.92–5.21 倍。"
+      ],
+      "summaryEn": "Develops a climate-adaptive BIPV facade assessment framework coupling climate resources, module properties, and explicit floor-dependent shading geometry across 12,080 records (41 countries, 62 cities). Benchmarks 9 ML models with city-grouped transfer and SHAP attribution, achieving 7.10% MAPE in 5-fold city-grouped CV.",
+      "summaryZh": "构建融合气候资源、组件特性与逐层显式遮挡几何的 BIPV 立面发电评估框架，覆盖 41 国 62 城共 12,080 条样本；对 9 种机器学习模型开展跨城分组迁移、消融与 SHAP 归因分析，ExtraTrees 在五折跨城验证中达到 7.10% MAPE。",
+      "abstract": "Low-carbon building retrofits require high-value photovoltaic facades to be identified at the design stage, but climatic differences and floor-dependent shading pose challenges for annual yield prediction and cross-city application. This study develops a building-integrated photovoltaics (BIPV) facade assessment framework that combines climate resources, module characteristics and explicit obstruction geometry. Using 12,080 simulated and converted records covering 41 countries and 62 cities, it compares nine regression models and conducts grouped transfer assessments, paired ablation experiments and feature-attribution analyses. ExtraTrees achieved a mean absolute percentage error (MAPE) of 9.57% in the original city-grouped holdout experiment and 7.10% in the added five-fold city-grouped evaluation (95% city-cluster interval: 6.14%–8.28%), with transfer performance varying across cities and climatic conditions. MAPE was 10.38% for the annual comparison against the pvlib reference in Hohhot and 7.28% for the comparison of the original short-term April–May series against field measurements. End-to-end timing showed that cold-start computation for 1000 alternatives, including feature preparation and model loading, was 4.92–5.21 times faster than the physical reference workflow.",
+      "bibtex": "@article{wang2026occlusion,\n  title     = {Occlusion-aware machine learning for climate-adaptive {BIPV} facade yield prediction},\n  author    = {Wang, Xinsen and Aoqier, Buyin and Liu, Yunlei and Li, Guo and Xu, Guoqiang},\n  journal   = {Results in Engineering},\n  volume    = {32},\n  pages     = {113363},\n  year      = {2026},\n  publisher = {Elsevier},\n  doi       = {10.1016/j.rineng.2026.113363}\n}"
+    },
+    {
+      "id": "paper-2026-02",
+      "title": "“Inheritance” or “innovation”? Data-driven multi-scale generative framework for building facade color planning in historic districts",
+      "authors": [
+        "Xinsen Wang",
+        "Guoqiang Xu*",
+        "Xuefeng Zhao",
+        "Guo Li",
+        "Zuhao Zeng",
+        "Weijie Xia"
+      ],
+      "affiliation": "School of Architecture, Inner Mongolia University of Technology, Hohhot, 010051, China",
+      "journal": "Journal of Asian Architecture and Building Engineering",
+      "publisher": "Taylor & Francis",
+      "year": 2026,
+      "volume": "pp. 1–16",
+      "pages": "17 pp.",
+      "partition": "A&HCI / SCIE",
+      "impactFactor": "1st Author",
+      "firstAuthor": true,
+      "badges": [
+        {
+          "text": "JAABE 2026",
+          "tone": "slate",
+          "position": "top-right"
+        }
+      ],
+      "doi": "10.1080/13467581.2026.2689768",
+      "pdfUrl": "./assets/papers/wang2026inheritance.pdf",
+      "firstPageImg": "./assets/covers/2026_jaabe_p1.webp",
+      "graphicalAbstract": "./assets/images/papers/wang2026inheritance.jpg",
+      "scholarUrl": "https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ",
+      "tiltDeg": 0.28,
+      "keywords": [
+        "Historic districts",
+        "Urban heritage conservation",
+        "Deep learning",
+        "Street view imagery",
+        "Building facade color planning"
+      ],
+      "highlights": [
+        "End-to-end computational framework combining DeepLab v3+ facade segmentation, two-stage weighted K-Means clustering, and quadratic Bézier generation.",
+        "Improves regional color gene extraction silhouette coefficient from 0.58 to 0.73 and autonomously synthesizes 250+ typology-specific color schemes.",
+        "Quantitatively demonstrates statistical independence (r = 0.058) between historical coherence and color innovation, validated by expert correlation (r > 0.8)."
+      ],
+      "highlightsZh": [
+        "提出融合 DeepLab v3+ 语义分割、两阶段加权 K-Means 聚类与二次贝塞尔曲线插值的端到端计算色彩规划框架。",
+        "将地域色彩基因提取轮廓系数由 0.58 提升至 0.73，自动生成 250+ 套类型学建筑立面色彩方案。",
+        "定量揭示历史文脉连贯性与色彩创新之间的统计独立性（r = 0.058），与专家主观评估高度一致（r > 0.8）。"
+      ],
+      "summaryEn": "Proposes an end-to-end computational color planning framework integrating DeepLab v3+ facade segmentation, two-stage weighted K-Means clustering (silhouette coefficient 0.58 → 0.73), and quadratic Bézier generation to synthesize 250+ typology-specific schemes validated via 3D harmony, historicity, and innovation metrics.",
+      "summaryZh": "提出融合 DeepLab v3+ 语义分割、两阶段加权 K-Means 聚类（轮廓系数由 0.58 提升至 0.73）与二次贝塞尔曲线生成的端到端历史街区色彩规划框架，自动生成 250+ 套类型学色彩方案并通过三维定量指标与实证评估验证。",
+      "abstract": "Building Facade Color Planning in historic districts requires balancing cultural continuity with contemporary aesthetic demands. Addressing the limitations of existing methods in micro-scale precision and generative control, this study proposes an end-to-end computational framework integrating deep learning semantic segmentation, two-stage weighted clustering, and Bézier curve generation. Through empirical analysis of street-view imagery from Shenyang Fangcheng, the methodology utilizes the DeepLab model to precisely isolate facade elements. An enhanced clustering algorithm subsequently improves the silhouette coefficient of color extraction from 0.58 to 0.73 compared to traditional approaches, establishing a high-fidelity regional color gene library. In the generation and application stage, a logic based on color co-occurrence matrices and quadratic Bézier interpolation is constructed to autonomously synthesize 250 schemes; representative buildings are then manually abstracted into typology-specific facade prototypes, to which the generated palette weights are assigned through constrained component-level matching. A three-dimensional quantitative evaluation reveals a critical finding: historical coherence and color innovation exhibit statistical independence (r = 0.058). Human-machine verification confirms a strong correlation (r > 0.8) between computational metrics and expert assessment.",
+      "bibtex": "@article{wang2026inheritance,\n  title     = {“Inheritance” or “innovation”? Data-driven multi-scale generative framework for building facade color planning in historic districts},\n  author    = {Wang, Xinsen and Xu, Guoqiang and Zhao, Xuefeng and Li, Guo and Zeng, Zuhao and Xia, Weijie},\n  journal   = {Journal of Asian Architecture and Building Engineering},\n  pages     = {1--16},\n  year      = {2026},\n  publisher = {Taylor \\& Francis},\n  doi       = {10.1080/13467581.2026.2689768}\n}"
+    },
+    {
+      "id": "paper-2026-03",
+      "title": "Probabilistic short-term power prediction for building-integrated photovoltaic-storage systems in remote Inner Mongolian pastoral buildings using selective residual fusion",
+      "authors": [
+        "Yunlei Liu",
+        "Guoqiang Xu*",
+        "Guo Li",
+        "Xinsen Wang",
+        "Buyin Aoqier"
+      ],
+      "affiliation": "School of Architecture, Inner Mongolia University of Technology, Hohhot, 010051, China",
+      "journal": "Sustainable Energy Technologies and Assessments",
+      "publisher": "Elsevier",
+      "year": 2026,
+      "volume": "Vol. 93, 105328",
+      "pages": "Journal Article",
+      "partition": "CAS Q2 / JCR Q1",
+      "impactFactor": "Co-Author",
+      "firstAuthor": false,
+      "badges": [
+        {
+          "text": "SETA · Vol. 93",
+          "tone": "ochre",
+          "position": "top-right"
+        }
+      ],
+      "doi": "",
+      "pdfUrl": "",
+      "firstPageImg": "",
+      "graphicalAbstract": "",
+      "scholarUrl": "https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ",
+      "tiltDeg": -0.22,
+      "keywords": [
+        "Building-integrated photovoltaics",
+        "PV-storage systems",
+        "Probabilistic power prediction",
+        "Selective residual fusion",
+        "Pastoral buildings"
+      ],
+      "highlights": [
+        "Selective residual fusion architecture tailored for probabilistic short-term power forecasting of off-grid BIPV-storage pastoral buildings.",
+        "Captures multi-scale uncertainty under severe continental climate fluctuations across remote Inner Mongolian settlements.",
+        "Enhances microgrid dispatch reliability and energy self-sufficiency for low-carbon regional architecture."
+      ],
+      "highlightsZh": [
+        "针对内蒙古偏远牧区建筑光储微电网，提出选择性残差融合短期概率功率预测架构。",
+        "有效刻画极端大陆性气候波动下的多尺度发电与储能不确定性。",
+        "显著提升低碳地域建筑离网能源调度可靠性与自给韧性。"
+      ],
+      "summaryEn": "Introduces a selective residual fusion architecture for probabilistic short-term power forecasting of BIPV-storage microgrids in remote Inner Mongolian pastoral dwellings, enhancing energy dispatch resilience under severe continental weather fluctuations.",
+      "summaryZh": "面向内蒙古偏远牧区建筑光储微电网，提出基于选择性残差融合的短期概率功率预测方法，显著提升极端气候波动下的建筑能源调度可靠性。",
+      "abstract": "Remote pastoral settlements in Inner Mongolia rely heavily on off-grid building-integrated photovoltaic-storage (BIPV-storage) systems, yet abrupt continental meteorological variations pose substantial challenges for deterministic energy scheduling. This study introduces a selective residual fusion framework for probabilistic short-term power prediction tailored to regional pastoral buildings, quantifying predictive uncertainty while improving dispatch resilience and renewable utilization.",
+      "bibtex": "@article{liu2026probabilistic,\n  title     = {Probabilistic short-term power prediction for building-integrated photovoltaic-storage systems in remote Inner Mongolian pastoral buildings using selective residual fusion},\n  author    = {Liu, Yunlei and Xu, Guoqiang and Li, Guo and Wang, Xinsen and Aoqier, Buyin},\n  journal   = {Sustainable Energy Technologies and Assessments},\n  volume    = {93},\n  pages     = {105328},\n  year      = {2026},\n  publisher = {Elsevier}\n}"
+    }
+  ]
+}

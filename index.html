@@ -1,280 +1,525 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lighting="gallery-warm">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xinsen Wang / Academic Homepage</title>
-  <meta name="description" content="Academic homepage of Xinsen Wang (汪鑫森) — Architecture, Thermal Comfort, Cities, Thermal Environment, Climate Change." />
-  <meta property="og:title" content="Xinsen Wang / Academic Homepage" />
+  <title>Xinsen Wang / Academic Exhibition &amp; Research Archive</title>
+  <meta name="description" content="Tactile physical exhibition homepage, hanging research paper wall, and architectural portfolio of Xinsen Wang (汪鑫森) — Architecture, Thermal Comfort, Cities, Thermal Environment, Climate Change." />
+  <meta property="og:title" content="Xinsen Wang / Academic Exhibition &amp; Research Archive" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xinsenwang.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/gallery-tokens.css" />
+  <link rel="stylesheet" href="assets/css/paper-wall.css" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-page="home">
-  <!-- Top Sticky Navigation Bar -->
-  <header class="masthead">
-    <div class="masthead__inner">
-      <div class="nav-left">
-        <a class="nav-brand" href="index.html">
-          <span class="nav-brand__dot" aria-hidden="true"></span>
-          <span data-i18n="nav.brand">Homepage</span>
-        </a>
-        <nav aria-label="Primary Navigation">
-          <ul class="nav-links">
-            <li><a href="#about" data-i18n="nav.about">About Me</a></li>
-            <li><a href="#news" data-i18n="nav.news">News</a></li>
-            <li><a href="#publications" data-i18n="nav.publications">Publications</a></li>
-            <li><a href="#educations" data-i18n="nav.educations">Educations</a></li>
-            <li><a href="#awards" data-i18n="nav.awards">Honors &amp; Awards</a></li>
-            <li>
-              <a class="nav-portfolio-link" href="portfolio.html">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-                <span data-i18n="nav.portfolio">Portfolio</span>
-              </a>
+  <!-- Layer 1: Unified Overhead 75-deg Track Spotlight Lighting Field -->
+  <div class="lighting-overlay" aria-hidden="true"></div>
+
+  <!-- Layer 0..5: Continuous Physical Exhibition Hall -->
+  <div class="exhibition-shell">
+    <!-- Layer 0b: Left Structural Fair-Faced Shimizu Concrete Column -->
+    <aside class="concrete-column" aria-hidden="true"></aside>
+
+    <!-- Layer 6: Frosted Museum Glass Navigation Masthead -->
+    <header class="masthead">
+      <div class="masthead__inner">
+        <div class="nav-left">
+          <a class="nav-brand" href="index.html">
+            <span class="nav-brand__badge" aria-hidden="true">W</span>
+            <span data-i18n="nav.brand">XINSEN WANG</span>
+            <span class="nav-brand__sub" data-i18n="nav.brandSub">// ARCHIVE</span>
+          </a>
+          <nav aria-label="Primary Navigation">
+            <ul class="nav-links">
+              <li><a href="#about" data-i18n="nav.about">Profile</a></li>
+              <li><a href="#news" data-i18n="nav.news">Dispatch</a></li>
+              <li><a href="#publications" data-i18n="nav.publications">Paper Wall</a></li>
+              <li><a href="#educations" data-i18n="nav.educations">Timeline</a></li>
+              <li><a href="#awards" data-i18n="nav.awards">Honors</a></li>
+              <li>
+                <a class="nav-pill-link" href="portfolio.html">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                  <span data-i18n="nav.portfolio">Portfolio</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="nav-right">
+          <button type="button" class="lighting-toggle" title="Toggle Gallery Lighting (4300K / 5400K)">
+            <i class="lighting-toggle__dot" aria-hidden="true"></i>
+            <span>4300K Warm</span>
+          </button>
+
+          <button type="button" class="lang-toggle" aria-label="Switch Language">
+            <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
+            <span class="lang-toggle__opt" data-lang="zh">中文</span>
+          </button>
+
+          <button type="button" class="nav-mobile-btn" aria-label="Toggle Menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- =================================================================
+           ZONE 00 · Curatorial Profile Installation (Left Avatar + Quick Cards)
+           ================================================================= -->
+      <section class="wall-band profile-band" id="about">
+        <div class="concrete-marker" aria-hidden="true">
+          <span class="concrete-marker-code">00</span>
+          <span class="concrete-marker-sub">PROFILE</span>
+        </div>
+
+        <div class="wall-section-inner">
+          <div class="profile-grid">
+            <!-- Left Side: Pinned Archival Portrait Print & Contact Plaque -->
+            <div class="curator-column">
+              <div class="portrait-mount">
+                <img class="hw-pin hw-pin--lg portrait-pin-top" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
+                <img class="hw-tape portrait-tape-corner" src="./assets/hardware/tape-kraft.png" alt="" aria-hidden="true" />
+                <div class="portrait-photo-well">
+                  <img class="portrait-photo" src="assets/images/avatar.jpg" alt="Xinsen Wang portrait" />
+                  <div class="portrait-photo-grain" aria-hidden="true"></div>
+                </div>
+                <div class="portrait-plate-caption">
+                  <span data-i18n="sidebar.plateCaption">CURATORIAL ARCHIVE · NO. 01</span>
+                  <span>2026</span>
+                </div>
+              </div>
+
+              <div class="curator-identity">
+                <h1 class="curator-name">
+                  <span data-i18n="sidebar.name">Xinsen Wang</span>
+                  <span class="curator-name-sub" data-i18n="sidebar.nameSub">汪鑫森</span>
+                </h1>
+                <p class="curator-affil" data-i18n="sidebar.affil">Inner Mongolia University of Technology · Xi'an Jiaotong University</p>
+
+                <ul class="curator-links">
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span data-i18n="sidebar.location">Hohhot / Xi'an, China</span>
+                  </li>
+                  <li>
+                    <a href="mailto:20251100487@imut.edu.cn">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                      <span>20251100487@imut.edu.cn</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                      <span data-i18n="sidebar.github">GitHub</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                      <span data-i18n="sidebar.scholar">Google Scholar</span>
+                    </a>
+                  </li>
+                  <li class="curator-links__accent">
+                    <a href="wall.html">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M7 7v11a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V7"/><path d="M9 4v3M15 4v3"/></svg>
+                      <span data-i18n="sidebar.fullWall">Full-Hall Paper Wall</span>
+                    </a>
+                  </li>
+                  <li class="curator-links__accent">
+                    <a href="portfolio.html">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                      <span data-i18n="sidebar.portfolio">Architectural Portfolio</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right Side: Concise Justified Intro + 3 Pinned Archival Index Cards -->
+            <div class="curator-main">
+              <p class="about-kicker" data-i18n="about.kicker">CURATORIAL PROFILE · ARCHITECTURE &amp; CLIMATE RESEARCH</p>
+              <p class="about-lead" data-i18n-html="about.short"></p>
+
+              <div class="index-cards-grid">
+                <div class="pinned-index-card tactile-cardstock">
+                  <img class="hw-pin" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
+                  <span class="index-card__label" data-i18n="card.1.label">M.Arch. · 2025–2028</span>
+                  <span class="index-card__title" data-i18n="card.1.title">Inner Mongolia Univ. of Tech.</span>
+                  <span class="index-card__sub" data-i18n="card.1.sub">Regional Green Architecture Laboratory, School of Architecture</span>
+                </div>
+                <div class="pinned-index-card tactile-cardstock">
+                  <img class="hw-pin" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" />
+                  <span class="index-card__label" data-i18n="card.2.label">Exchange · 2026–2028</span>
+                  <span class="index-card__title" data-i18n="card.2.title">Xi'an Jiaotong University</span>
+                  <span class="index-card__sub" data-i18n="card.2.sub">Thermal Comfort Research Group, Human Settlements &amp; Civil Eng.</span>
+                </div>
+                <div class="pinned-index-card tactile-cardstock">
+                  <img class="hw-pin" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
+                  <span class="index-card__label" data-i18n="card.3.label">Research Archive</span>
+                  <span class="index-card__title" data-i18n="card.3.title">3 Journal Papers (2026)</span>
+                  <span class="index-card__sub" data-i18n="card.3.sub">BIPV Yield ML · Historic Facade AI · Urban Thermal Comfort</span>
+                </div>
+              </div>
+
+              <div class="specimen-tags">
+                <span class="specimen-tag">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>
+                  <span data-i18n="interests.arch">Architecture</span>
+                </span>
+                <span class="specimen-tag">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+                  <span data-i18n="interests.comfort">Thermal Comfort</span>
+                </span>
+                <span class="specimen-tag">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
+                  <span data-i18n="interests.cities">Cities</span>
+                </span>
+                <span class="specimen-tag">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+                  <span data-i18n="interests.thermal">Thermal Environment</span>
+                </span>
+                <span class="specimen-tag">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"/></svg>
+                  <span data-i18n="interests.climate">Climate Change</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           ZONE 01 · Pinned News Dispatch Sheet
+           ================================================================= -->
+      <section class="wall-band news-band" id="news">
+        <div class="concrete-marker" aria-hidden="true">
+          <span class="concrete-marker-code">01</span>
+          <span class="concrete-marker-sub">NEWS</span>
+        </div>
+
+        <div class="wall-section-inner">
+          <div class="wall-section-head">
+            <div class="wall-section-title-group">
+              <p class="wall-section-kicker" data-i18n="section.newsSub">RECENT UPDATES</p>
+              <h2 class="wall-section-title" data-i18n="section.news">News &amp; Dispatch</h2>
+            </div>
+          </div>
+
+          <div class="dispatch-sheet tactile-cardstock">
+            <img class="hw-pin hw-pin--tl" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
+            <img class="hw-pin hw-pin--tr" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
+            <ul class="news-list">
+              <li>
+                <span class="news-date" data-i18n="news.1.date">2026.09</span>
+                <span class="news-text" data-i18n-html="news.1.text"></span>
+              </li>
+              <li>
+                <span class="news-date" data-i18n="news.2.date">2026.06</span>
+                <span class="news-text" data-i18n-html="news.2.text"></span>
+              </li>
+              <li>
+                <span class="news-date" data-i18n="news.3.date">2026</span>
+                <span class="news-text" data-i18n-html="news.3.text"></span>
+              </li>
+              <li>
+                <span class="news-date" data-i18n="news.4.date">2026</span>
+                <span class="news-text" data-i18n-html="news.4.text"></span>
+              </li>
+              <li>
+                <span class="news-date" data-i18n="news.5.date">2025.09</span>
+                <span class="news-text" data-i18n-html="news.5.text"></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           ZONE 02 · CENTERPIECE — Physical Hanging Paper Exhibition Wall
+           ================================================================= -->
+      <section class="wall-band papers-band" id="publications">
+        <div class="wall-section-inner">
+          <div class="wall-section-head">
+            <div class="wall-section-title-group">
+              <p class="wall-section-kicker" data-i18n="section.publicationsSub">CLICK ANY HUNG A4 SHEET TO TAKE DOWN &amp; READ FULL PDF</p>
+              <h2 class="wall-section-title" data-i18n="section.publications">Published Research Wall</h2>
+            </div>
+
+            <div class="wall-controls-bar">
+              <div class="segmented-control" role="group" aria-label="Publication Display Mode">
+                <button type="button" class="segmented-btn is-active" data-pub-mode="wall" data-i18n="wall.modeWall">Hanging Wall</button>
+                <button type="button" class="segmented-btn" data-pub-mode="list" data-i18n="wall.modeList">Visual Abstracts</button>
+              </div>
+              <a class="wall-action-pill" href="wall.html" data-i18n="wall.openFull">Full-Hall Panorama ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Default Mode: Real Physical Stainless Steel Cable Rail with Hung A4 Papers -->
+        <div id="embedded-paper-wall" class="embedded-wall-stage"></div>
+
+        <!-- Alternative Mode: Tactile Visual Abstract Cards (Pipeline Diagrams) -->
+        <div id="visual-pub-list-wrap" class="wall-section-inner" hidden>
+          <div id="visual-pub-list" class="visual-pub-list"></div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           ZONE 03 · Educations & Research Groups
+           ================================================================= -->
+      <section class="wall-band edu-band" id="educations">
+        <div class="concrete-marker" aria-hidden="true">
+          <span class="concrete-marker-code">03</span>
+          <span class="concrete-marker-sub">TIMELINE</span>
+        </div>
+
+        <div class="wall-section-inner">
+          <div class="wall-section-head">
+            <div class="wall-section-title-group">
+              <p class="wall-section-kicker" data-i18n="section.educationsSub">ACADEMIC TRAJECTORY</p>
+              <h2 class="wall-section-title" data-i18n="section.educations">Educations &amp; Research Groups</h2>
+            </div>
+          </div>
+
+          <ul class="edu-list">
+            <li class="edu-item edu-item--current tactile-cardstock">
+              <img class="hw-pin" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" />
+              <span class="edu-date" data-i18n="edu.1.date">2026.09 – 2028.09</span>
+              <div>
+                <h3 class="edu-org" data-i18n="edu.1.org">Xi'an Jiaotong University (XJTU)</h3>
+                <p class="edu-role" data-i18n="edu.1.role"></p>
+                <p class="edu-desc" data-i18n="edu.1.desc"></p>
+              </div>
+            </li>
+            <li class="edu-item edu-item--current tactile-cardstock">
+              <img class="hw-pin" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
+              <span class="edu-date" data-i18n="edu.2.date">2025.09 – 2028.09</span>
+              <div>
+                <h3 class="edu-org" data-i18n="edu.2.org">Inner Mongolia University of Technology (IMUT)</h3>
+                <p class="edu-role" data-i18n="edu.2.role"></p>
+                <p class="edu-desc" data-i18n="edu.2.desc"></p>
+              </div>
+            </li>
+            <li class="edu-item tactile-cardstock">
+              <img class="hw-pin" src="./assets/hardware/pin-steel.png" alt="" aria-hidden="true" />
+              <span class="edu-date" data-i18n="edu.3.date">2020.09 – 2025.06</span>
+              <div>
+                <h3 class="edu-org" data-i18n="edu.3.org">Shenyang University</h3>
+                <p class="edu-role" data-i18n="edu.3.role"></p>
+                <p class="edu-desc" data-i18n="edu.3.desc"></p>
+              </div>
             </li>
           </ul>
-        </nav>
-      </div>
-
-      <div class="nav-right">
-        <button type="button" class="lang-toggle" aria-label="Switch Language">
-          <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
-          <span class="lang-toggle__opt" data-lang="zh">中文</span>
-        </button>
-
-        <button type="button" class="nav-mobile-btn" aria-label="Toggle Menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Classic Left-Sidebar + Right Research-First Academic Layout -->
-  <div class="academic-layout">
-    <!-- Left Sticky Author Sidebar -->
-    <aside class="author-sidebar">
-      <div class="author-avatar-wrap">
-        <img class="author-avatar" src="assets/images/avatar.jpg" alt="Xinsen Wang avatar" />
-      </div>
-
-      <div class="author-meta-block">
-        <h1 class="author-name">
-          <span data-i18n="sidebar.name">Xinsen Wang</span>
-          <span class="author-name-sub" data-i18n="sidebar.nameSub">汪鑫森</span>
-        </h1>
-        <p class="author-affil" data-i18n="sidebar.affil">Inner Mongolia University of Technology &amp; Xi'an Jiaotong University</p>
-        <p class="author-bio" data-i18n="sidebar.bio"></p>
-      </div>
-
-      <ul class="author-links">
-        <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          <span data-i18n="sidebar.location">Hohhot / Xi'an, China</span>
-        </li>
-        <li>
-          <a href="mailto:20251100487@imut.edu.cn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <span>20251100487@imut.edu.cn</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            <span data-i18n="sidebar.github">GitHub</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            <span data-i18n="sidebar.scholar">Google Scholar</span>
-          </a>
-        </li>
-        <li class="author-links__portfolio">
-          <a href="portfolio.html">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-            <span data-i18n="sidebar.portfolio">Architectural Portfolio</span>
-          </a>
-        </li>
-      </ul>
-    </aside>
-
-    <!-- Right Main Academic Content -->
-    <main class="academic-main">
-      <!-- About Me (Concise Intro + Quick-Info Cards) -->
-      <section class="about-section" id="about">
-        <p data-i18n-html="about.short"></p>
-
-        <div class="quick-cards">
-          <div class="quick-card">
-            <span class="quick-card__label" data-i18n="card.1.label">M.Arch. · 2025–2028</span>
-            <span class="quick-card__title" data-i18n="card.1.title">Inner Mongolia Univ. of Tech.</span>
-            <span class="quick-card__sub" data-i18n="card.1.sub">Regional Green Architecture Laboratory</span>
-          </div>
-          <div class="quick-card">
-            <span class="quick-card__label" data-i18n="card.2.label">Exchange · 2026–2028</span>
-            <span class="quick-card__title" data-i18n="card.2.title">Xi'an Jiaotong University</span>
-            <span class="quick-card__sub" data-i18n="card.2.sub">Thermal Comfort Research Group, SHSCE</span>
-          </div>
-          <div class="quick-card">
-            <span class="quick-card__label" data-i18n="card.3.label">Research Output</span>
-            <span class="quick-card__title" data-i18n="card.3.title">3 SCI / SSCI Papers (2026)</span>
-            <span class="quick-card__sub" data-i18n="card.3.sub">BIPV ML · Facade AI · Urban Thermal Comfort</span>
-          </div>
-        </div>
-
-        <div class="research-tags">
-          <span class="research-topic">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>
-            <span data-i18n="interests.arch">Architecture</span>
-          </span>
-          <span class="research-topic">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
-            <span data-i18n="interests.comfort">Thermal Comfort</span>
-          </span>
-          <span class="research-topic">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
-            <span data-i18n="interests.cities">Cities</span>
-          </span>
-          <span class="research-topic">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
-            <span data-i18n="interests.thermal">Thermal Environment</span>
-          </span>
-          <span class="research-topic">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"/></svg>
-            <span data-i18n="interests.climate">Climate Change</span>
-          </span>
         </div>
       </section>
 
-      <!-- News -->
-      <section id="news">
-        <div class="section-heading">
-          <h2 data-i18n="section.news">News</h2>
-          <span class="section-heading__sub" data-i18n="section.newsSub">Updates</span>
+      <!-- =================================================================
+           ZONE 04 · Honors & Awards Archival Ledger
+           ================================================================= -->
+      <section class="wall-band awards-band" id="awards">
+        <div class="concrete-marker" aria-hidden="true">
+          <span class="concrete-marker-code">04</span>
+          <span class="concrete-marker-sub">HONORS</span>
         </div>
-        <ul class="news-list">
-          <li>
-            <span class="news-date" data-i18n="news.1.date">2026.09</span>
-            <span class="news-text" data-i18n-html="news.1.text"></span>
-          </li>
-          <li>
-            <span class="news-date" data-i18n="news.2.date">2026.06</span>
-            <span class="news-text" data-i18n-html="news.2.text"></span>
-          </li>
-          <li>
-            <span class="news-date" data-i18n="news.3.date">2026</span>
-            <span class="news-text" data-i18n-html="news.3.text"></span>
-          </li>
-          <li>
-            <span class="news-date" data-i18n="news.4.date">2026</span>
-            <span class="news-text" data-i18n-html="news.4.text"></span>
-          </li>
-          <li>
-            <span class="news-date" data-i18n="news.5.date">2025.09</span>
-            <span class="news-text" data-i18n-html="news.5.text"></span>
-          </li>
-        </ul>
-      </section>
 
-      <!-- Selected Publications (Primary Research Focus) -->
-      <section id="publications">
-        <div class="section-heading">
-          <h2 data-i18n="section.publications">Selected Publications</h2>
-          <span class="section-heading__sub" data-i18n="section.publicationsSub">Journal Articles · Click figure to zoom</span>
-        </div>
-        <div class="pub-list" id="publications-list"></div>
-      </section>
-
-      <!-- Educations & Research Groups -->
-      <section id="educations">
-        <div class="section-heading">
-          <h2 data-i18n="section.educations">Educations &amp; Research Groups</h2>
-          <span class="section-heading__sub" data-i18n="section.educationsSub">Academic Background</span>
-        </div>
-        <ul class="edu-list">
-          <li class="edu-item edu-item--current">
-            <span class="edu-date" data-i18n="edu.1.date">2026.09 – 2028.09</span>
-            <div>
-              <h3 class="edu-org" data-i18n="edu.1.org">Xi'an Jiaotong University (XJTU)</h3>
-              <p class="edu-role" data-i18n="edu.1.role"></p>
-              <p class="edu-desc" data-i18n="edu.1.desc"></p>
+        <div class="wall-section-inner">
+          <div class="wall-section-head">
+            <div class="wall-section-title-group">
+              <p class="wall-section-kicker" data-i18n="section.awardsSub">20 DESIGN &amp; ACADEMIC DISTINCTIONS</p>
+              <h2 class="wall-section-title" data-i18n="section.awards">Honors and Awards</h2>
             </div>
-          </li>
-          <li class="edu-item edu-item--current">
-            <span class="edu-date" data-i18n="edu.2.date">2025.09 – 2028.09</span>
-            <div>
-              <h3 class="edu-org" data-i18n="edu.2.org">Inner Mongolia University of Technology (IMUT)</h3>
-              <p class="edu-role" data-i18n="edu.2.role"></p>
-              <p class="edu-desc" data-i18n="edu.2.desc"></p>
-            </div>
-          </li>
-          <li class="edu-item">
-            <span class="edu-date" data-i18n="edu.3.date">2020.09 – 2025.06</span>
-            <div>
-              <h3 class="edu-org" data-i18n="edu.3.org">Shenyang University</h3>
-              <p class="edu-role" data-i18n="edu.3.role"></p>
-              <p class="edu-desc" data-i18n="edu.3.desc"></p>
-            </div>
-          </li>
-        </ul>
-      </section>
-
-      <!-- Honors and Awards -->
-      <section id="awards">
-        <div class="section-heading">
-          <h2 data-i18n="section.awards">Honors and Awards</h2>
-          <span class="section-heading__sub" data-i18n="section.awardsSub">20 Distinctions</span>
-        </div>
-        <div class="awards-summary">
-          <span class="award-stat-pill"><strong>2</strong> <span data-i18n="awards.stat1">National 1st Prizes</span></span>
-          <span class="award-stat-pill"><strong>4</strong> <span data-i18n="awards.stat2">Provincial 1st Prizes</span></span>
-          <span class="award-stat-pill"><strong>20</strong> <span data-i18n="awards.stat3">Total Honors</span></span>
-        </div>
-        <ul class="award-list" id="awards-list"></ul>
-        <button type="button" class="awards-toggle-btn" id="awards-toggle-btn" data-i18n="awards.showAll">Show all 20 awards</button>
-      </section>
-
-      <!-- Compact Architectural Portfolio Link Section -->
-      <section id="portfolio-section">
-        <div class="section-heading">
-          <h2 data-i18n="section.portfolio">Architectural Portfolio</h2>
-          <span class="section-heading__sub" data-i18n="section.portfolioSub">Design Works 2020–2025</span>
-        </div>
-        <div class="portfolio-banner">
-          <div>
-            <div style="font-size:14px; color:var(--ink-secondary); line-height:1.6;" data-i18n-html="homePort.desc"></div>
-            <div class="portfolio-banner__thumbs" id="home-portfolio-thumbs"></div>
           </div>
-          <a class="profile-link-btn profile-link-btn--primary" href="portfolio.html">
-            <span data-i18n="homePort.ctaBtn">Open Portfolio Gallery</span>
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+
+          <div class="awards-ledger tactile-cardstock">
+            <img class="hw-pin hw-pin--tl" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" />
+            <img class="hw-pin hw-pin--tr" src="./assets/hardware/pin-brass.png" alt="" aria-hidden="true" />
+
+            <div class="awards-summary">
+              <span class="award-stat-pill"><strong>2</strong> <span data-i18n="awards.stat1">National 1st Prizes</span></span>
+              <span class="award-stat-pill"><strong>4</strong> <span data-i18n="awards.stat2">Provincial 1st Prizes</span></span>
+              <span class="award-stat-pill"><strong>20</strong> <span data-i18n="awards.stat3">Total Honors</span></span>
+            </div>
+
+            <ul class="award-list" id="awards-list"></ul>
+            <button type="button" class="awards-toggle-btn" id="awards-toggle-btn" data-i18n="awards.showAll">Expand all 20 awards</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           ZONE 05 · Architectural Portfolio Studio Pin-Up Preview
+           ================================================================= -->
+      <section class="wall-band portfolio-band" id="portfolio-section">
+        <div class="concrete-marker" aria-hidden="true">
+          <span class="concrete-marker-code">05</span>
+          <span class="concrete-marker-sub">PORTFOLIO</span>
+        </div>
+
+        <div class="wall-section-inner">
+          <div class="wall-section-head">
+            <div class="wall-section-title-group">
+              <p class="wall-section-kicker" data-i18n="section.portfolioSub">PIN-UP EXHIBITION · 2020–2025</p>
+              <h2 class="wall-section-title" data-i18n="section.portfolio">Architectural Portfolio</h2>
+            </div>
+          </div>
+
+          <div class="portfolio-strip-box tactile-cardstock">
+            <div class="portfolio-strip-head">
+              <p class="portfolio-strip-desc" data-i18n-html="homePort.desc"></p>
+              <a class="museum-cta-btn" href="portfolio.html" data-i18n="homePort.ctaBtn">Enter Portfolio Room →</a>
+            </div>
+            <div class="portfolio-pinup-row" id="home-portfolio-thumbs"></div>
+          </div>
         </div>
       </section>
     </main>
-  </div>
 
-  <!-- Paper Figure Zoom Modal -->
-  <div class="fig-modal" id="fig-modal" role="dialog" aria-modal="true" aria-hidden="true">
-    <img id="fig-modal-img" src="" alt="" />
-  </div>
-
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <span data-i18n="footer.copy">© 2026 Xinsen Wang. Hosted on GitHub Pages.</span>
-      <div class="site-footer__links">
-        <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
-        <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-        <a href="mailto:20251100487@imut.edu.cn">Email</a>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span data-i18n="footer.copy">© 2026 Xinsen Wang · Tactile Research &amp; Architecture Archive · Hosted on GitHub Pages.</span>
+        <div class="site-footer__links">
+          <a href="wall.html" data-i18n="nav.publications">Paper Wall</a>
+          <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+          <a href="https://github.com/XinsenWang" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://scholar.google.com/citations?hl=zh-CN&user=4l4P0hIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="mailto:20251100487@imut.edu.cn">Email</a>
+        </div>
       </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
+  <!-- Silky FLIP Take-Down & Interactive Multi-Page PDF Reader Modal -->
+  <section id="reader-overlay" class="reader-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Archival Paper Reader">
+    <div id="reader-shell" class="reader-shell">
+      <div id="reader-stage" class="reader-stage">
+        <div class="reader-toolbar">
+          <div class="reader-toolbar-group">
+            <button id="reader-toolbar-close" type="button" class="reader-btn" data-i18n="reader.backWall">← Hang Back</button>
+            <span class="reader-divider" aria-hidden="true"></span>
+            <button id="reader-toggle-thumbs" type="button" class="reader-btn" data-i18n="reader.thumbs">Thumbs</button>
+            <button id="reader-mode-scroll" type="button" class="reader-btn is-active" data-i18n="reader.scroll">Scroll</button>
+            <button id="reader-mode-single" type="button" class="reader-btn" data-i18n="reader.single">Single</button>
+          </div>
+
+          <div class="reader-toolbar-group">
+            <button id="reader-prev-page" type="button" class="reader-btn reader-btn--icon" aria-label="Previous Page">‹</button>
+            <span class="reader-page-indicator">
+              <input id="reader-page-input" class="reader-page-input" type="text" inputmode="numeric" value="1" aria-label="Current Page" />
+              <span id="reader-page-total">/ 1</span>
+            </span>
+            <button id="reader-next-page" type="button" class="reader-btn reader-btn--icon" aria-label="Next Page">›</button>
+          </div>
+
+          <div class="reader-toolbar-group">
+            <button id="reader-zoom-out" type="button" class="reader-btn reader-btn--icon" aria-label="Zoom Out">−</button>
+            <button id="reader-zoom-reset" type="button" class="reader-btn">
+              <span id="reader-zoom-readout" class="reader-zoom-readout">100%</span>
+            </button>
+            <button id="reader-zoom-in" type="button" class="reader-btn reader-btn--icon" aria-label="Zoom In">+</button>
+            <span class="reader-divider" aria-hidden="true"></span>
+            <button id="reader-toggle-loupe" type="button" class="reader-btn" data-i18n="reader.loupe">Loupe</button>
+            <button id="reader-toggle-focus" type="button" class="reader-btn" data-i18n="reader.focus">Focus</button>
+          </div>
+        </div>
+
+        <div class="reader-body">
+          <aside id="reader-thumbs" class="reader-thumbs is-collapsed" aria-label="Page Thumbnails"></aside>
+          <div id="reader-pages-viewport" class="reader-pages-viewport" tabindex="0"></div>
+          <button id="reader-side-prev" type="button" class="reader-side-nav reader-side-nav--prev" aria-label="Previous Page">‹</button>
+          <button id="reader-side-next" type="button" class="reader-side-nav reader-side-nav--next" aria-label="Next Page">›</button>
+        </div>
+      </div>
+
+      <aside class="reader-dossier" aria-label="Academic Dossier">
+        <div class="dossier-header">
+          <div id="dossier-venue" class="dossier-venue-chip"></div>
+          <button id="dossier-close-btn" type="button" class="dossier-close-btn" data-i18n="reader.close">Hang Back ✕</button>
+        </div>
+
+        <div class="dossier-scroll">
+          <h2 id="dossier-title" class="dossier-title"></h2>
+          <div id="dossier-authors" class="dossier-authors"></div>
+          <p id="dossier-affiliation" class="dossier-affiliation"></p>
+
+          <div id="dossier-metrics" class="dossier-metrics"></div>
+
+          <div class="dossier-actions">
+            <a id="dossier-doi-link" class="dossier-action-btn dossier-action-btn--primary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="reader.openDoi">Open DOI ↗</a>
+            <a id="dossier-pdf-download" class="dossier-action-btn" href="#" download data-i18n="reader.downloadPdf">Download PDF ↓</a>
+          </div>
+
+          <div id="dossier-ga-wrap" style="display:none;">
+            <h3 class="dossier-section-title" data-i18n="reader.graphicalAbstract">Graphical Abstract / Pipeline</h3>
+            <div id="dossier-ga-frame" class="dossier-ga-frame">
+              <img id="dossier-ga-img" alt="" />
+              <p class="dossier-ga-hint" data-i18n="reader.graphicalHint">Click diagram to inspect full resolution</p>
+            </div>
+          </div>
+
+          <div id="dossier-highlights-wrap">
+            <h3 class="dossier-section-title" data-i18n="reader.highlights">Key Highlights</h3>
+            <ul id="dossier-highlights" class="dossier-highlights"></ul>
+          </div>
+
+          <div>
+            <h3 class="dossier-section-title" data-i18n="reader.abstract">Abstract</h3>
+            <p id="dossier-abstract" class="dossier-abstract"></p>
+          </div>
+
+          <div id="dossier-keywords-wrap">
+            <h3 class="dossier-section-title" data-i18n="reader.keywords">Keywords</h3>
+            <div id="dossier-keywords" class="dossier-keywords"></div>
+          </div>
+
+          <div>
+            <h3 class="dossier-section-title" data-i18n="reader.citation">Citation</h3>
+            <div class="citation-box">
+              <div class="citation-tabs">
+                <div class="citation-tab-group">
+                  <button type="button" class="citation-tab is-active" data-cite-style="bibtex">BibTeX</button>
+                  <button type="button" class="citation-tab" data-cite-style="apa">APA</button>
+                  <button type="button" class="citation-tab" data-cite-style="gbt">GB/T 7714</button>
+                </div>
+                <button id="citation-copy-btn" type="button" class="citation-copy-btn" data-i18n="reader.copyCite">Copy</button>
+              </div>
+              <pre id="citation-code" class="citation-code"></pre>
+            </div>
+          </div>
+
+          <div id="dossier-doi-card" class="dossier-doi-card">
+            <div id="dossier-doi-qr" class="dossier-doi-qr"></div>
+            <div>
+              <div class="dossier-metric-label" data-i18n="reader.doiArchive">Scannable DOI Archive</div>
+              <div id="dossier-doi-text" class="dossier-doi-text"></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div id="reader-loupe" class="reader-loupe" aria-hidden="true">
+      <canvas id="reader-loupe-canvas"></canvas>
+    </div>
+  </section>
+
+  <!-- Full-Res Diagram Zoom Modal -->
+  <div class="fig-modal" id="fig-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <img id="fig-modal-img" alt="" />
+  </div>
+
+  <!-- Toast -->
+  <div id="gallery-toast" class="gallery-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/vendor/pdfjs/pdf.min.js"></script>
+  <script src="assets/vendor/qrcode.min.js"></script>
   <script src="assets/js/i18n-data.js"></script>
+  <script src="assets/js/paper-wall-engine.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>

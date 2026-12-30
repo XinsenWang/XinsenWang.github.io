@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Architectural Portfolio Controller — Filtering, Views & Exhibition Lightbox
+   Tactile Architectural Portfolio Controller — Pin-Up Gallery & Light-Table
    ========================================================================== */
 
 (function () {
@@ -7,9 +7,7 @@
   if (!data) return;
 
   let activeCategory = "all";
-  let activeView = "grid"; // "grid" | "index"
-
-  // Lightbox state
+  let activeView = "grid";
   let lbProject = null;
   let lbPlates = [];
   let lbIndex = 0;
@@ -45,37 +43,41 @@
     gridEl.classList.toggle("is-index-view", activeView === "index");
 
     gridEl.innerHTML = filtered
-      .map((item) => {
+      .map((item, idx) => {
         const title = lang === "zh" ? item.titleZh : item.titleEn;
         const subtitle = lang === "zh" ? item.subtitleZh : item.subtitleEn;
         const cat = lang === "zh" ? item.catZh : item.catEn;
         const desc = lang === "zh" ? item.descZh : item.descEn;
         const context = lang === "zh" ? item.contextZh : item.contextEn;
-        const featuredCls = "";
+        const tapeSrc = item.tape === "blue" ? "./assets/hardware/tape-blue.png" : "./assets/hardware/tape-kraft.png";
+        const tapeRot = idx % 2 === 0 ? -2.4 : 2.1;
+        const tilt = typeof item.tilt === "number" ? item.tilt : 0;
 
         return `
-          <article class="gallery-card ${featuredCls}" data-project-id="${item.id}" tabindex="0" role="button" aria-label="${title}">
-            <div class="gallery-card__media">
-              <img src="assets/portfolio/thumbs/${item.cover}.webp" alt="${title}" decoding="async" />
-              <span class="arch-card__num">${item.id}</span>
-              <span class="arch-card__plates">${item.plates.length} ${t("port.platesSuffix")}</span>
-              <div class="gallery-card__overlay">
-                <span class="gallery-card__cta">
-                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          <article class="pinup-board" style="--board-tilt:${tilt}deg;--tape-rot:${tapeRot}deg" data-project-id="${item.id}" tabindex="0" role="button" aria-label="${title}">
+            <img class="pinup-board__tape" src="${tapeSrc}" alt="" aria-hidden="true" draggable="false" />
+            <div class="pinup-board__media">
+              <img src="assets/portfolio/thumbs/${item.cover}.webp" alt="${title}" />
+              <div class="paper-grain-overlay" style="opacity:0.22;" aria-hidden="true"></div>
+              <span class="pinup-board__num">NO.${item.id}</span>
+              <span class="pinup-board__plates">${item.plates.length} ${t("port.platesSuffix")}</span>
+              <div class="pinup-board__overlay">
+                <span class="pinup-board__cta">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                   ${t("port.openViewer")}
                 </span>
               </div>
             </div>
-            <div class="gallery-card__body">
-              <div class="gallery-card__top">
-                <span class="gallery-card__cat">${cat}</span>
-                <span class="gallery-card__year">${item.year}</span>
+            <div class="pinup-board__body">
+              <div class="pinup-board__top">
+                <span class="pinup-board__cat">${cat}</span>
+                <span class="pinup-board__year">${item.year}</span>
               </div>
-              <h3 class="gallery-card__title">${title}</h3>
-              <p class="gallery-card__subtitle">${subtitle}</p>
-              <p class="gallery-card__desc">${desc}</p>
-              <div class="gallery-card__footer">
-                <span class="gallery-card__award">${context}</span>
+              <h3 class="pinup-board__title">${title}</h3>
+              <p class="pinup-board__subtitle">${subtitle}</p>
+              <p class="pinup-board__desc">${desc}</p>
+              <div class="pinup-board__footer">
+                <span class="pinup-board__award">${context}</span>
                 <span>${item.plates.length} ${t("port.platesSuffix")} →</span>
               </div>
             </div>
@@ -84,7 +86,7 @@
       })
       .join("");
 
-    gridEl.querySelectorAll(".gallery-card").forEach((card) => {
+    gridEl.querySelectorAll(".pinup-board").forEach((card) => {
       const openHandler = () => openProject(card.dataset.projectId);
       card.addEventListener("click", openHandler);
       card.addEventListener("keydown", (e) => {
@@ -106,10 +108,9 @@
   }
 
   function openFullBook() {
-    const lang = getLang();
     lbProject = {
       id: "01–40",
-      catEn: "Complete Architectural Portfolio",
+      catEn: "Complete Architectural Monograph",
       catZh: "完整建筑作品集",
       year: "2020–2025",
       titleEn: "Complete Monograph (All 40 Plates)",
@@ -190,7 +191,6 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    // Filter pills
     document.querySelectorAll(".filter-pill").forEach((pill) => {
       pill.addEventListener("click", () => {
         activeCategory = pill.dataset.category;
@@ -199,7 +199,6 @@
       });
     });
 
-    // View switcher
     document.querySelectorAll(".view-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         activeView = btn.dataset.view;
@@ -208,11 +207,9 @@
       });
     });
 
-    // Full 40-plate book button
     const bookBtn = document.getElementById("open-full-book-btn");
     if (bookBtn) bookBtn.addEventListener("click", openFullBook);
 
-    // Lightbox controls
     const closeBtn = document.getElementById("lb-close");
     const prevBtn = document.getElementById("lb-prev");
     const nextBtn = document.getElementById("lb-next");
@@ -239,17 +236,12 @@
 
     window.addEventListener("site:langchange", () => {
       renderGallery();
-      if (lightboxEl && lightboxEl.classList.contains("is-open")) {
-        updateLightboxContent();
-      }
+      if (lightboxEl && lightboxEl.classList.contains("is-open")) updateLightboxContent();
     });
 
     renderGallery();
 
-    // Support deep link from homepage: portfolio.html#01
     const hashId = window.location.hash.replace("#", "").trim();
-    if (hashId && data.portfolio.some((p) => p.id === hashId)) {
-      openProject(hashId);
-    }
+    if (hashId && data.portfolio.some((p) => p.id === hashId)) openProject(hashId);
   });
 })();
